@@ -9,9 +9,13 @@
     "attribution": "Map: GTA VI in-game map via GTADB.ORG (CC BY 4.0), artwork by Rockstar Games. Cropped, labels removed."
   },
   "dataFiles": [
+    "data/completion.json",
     "data/side-quests.json",
     "data/stunt-jumps.json",
+    "data/base-jumps.json",
     "data/collectible-cards.json",
+    "data/waink.json",
+    "data/animals.json",
     "data/activities.json"
   ],
   "missablesFile": "data/missables.json"

@@ -1,0 +1,1737 @@
+{
+  "category": "waink",
+  "title": "WAiNK Locations",
+  "icon": "📱",
+  "groupLabel": "type",
+  "description": "108 known WAiNK scan spots: landmarks, curiosities, sculptures, No Flusher tags and Peewees billboards. 100 are needed for 100%.",
+  "items": [
+    {
+      "id": "waink-lawton-co-paper-mill",
+      "name": "Lawton Co. Paper Mill",
+      "group": "Landmark",
+      "area": "Mount Kalaga National Park",
+      "overview": "A landmark to scan in Mount Kalaga National Park.",
+      "guide": [
+        "Head to Mount Kalaga National Park and look for Lawton Co. Paper Mill.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-farmer-scrumpy-s-apple-orchard",
+      "name": "Farmer Scrumpy's Apple Orchard",
+      "group": "Landmark",
+      "area": "Port Gellhorn",
+      "overview": "A landmark to scan in Port Gellhorn.",
+      "guide": [
+        "Head to Port Gellhorn and look for Farmer Scrumpy's Apple Orchard.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-gellhorn-fun-fair",
+      "name": "Gellhorn Fun Fair",
+      "group": "Landmark",
+      "area": "Port Gellhorn",
+      "overview": "A landmark to scan in Port Gellhorn.",
+      "guide": [
+        "Head to Port Gellhorn and look for Gellhorn Fun Fair.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-belpoint-lighthouse",
+      "name": "Belpoint Lighthouse",
+      "group": "Landmark",
+      "area": "Leonida Keys",
+      "overview": "A landmark to scan in Leonida Keys.",
+      "guide": [
+        "Head to Leonida Keys and look for Belpoint Lighthouse.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-kalaga-lookout",
+      "name": "Kalaga Lookout",
+      "group": "Landmark",
+      "area": "Mount Kalaga National Park",
+      "overview": "A landmark to scan in Mount Kalaga National Park.",
+      "guide": [
+        "Head to Mount Kalaga National Park and look for Kalaga Lookout.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-dock-ring",
+      "name": "Dock Ring",
+      "group": "Landmark",
+      "area": "Vice City",
+      "overview": "A landmark to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Dock Ring.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-grayson-assembly",
+      "name": "Grayson Assembly",
+      "group": "Landmark",
+      "area": "Mount Kalaga National Park",
+      "overview": "A landmark to scan in Mount Kalaga National Park.",
+      "guide": [
+        "Head to Mount Kalaga National Park and look for Grayson Assembly.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-downtown-periscope",
+      "name": "Downtown Periscope",
+      "group": "Point of interest",
+      "area": "Vice City",
+      "overview": "A point of interest to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Downtown Periscope.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-howe-dairy-farm-s-big-udder",
+      "name": "Howe Dairy Farm's Big Udder",
+      "group": "Point of interest",
+      "area": "Port Gellhorn",
+      "overview": "A point of interest to scan in Port Gellhorn.",
+      "guide": [
+        "Head to Port Gellhorn and look for Howe Dairy Farm's Big Udder.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-tucker-s-citrus-farms-water-tower",
+      "name": "Tucker's Citrus Farms Water Tower",
+      "group": "Point of interest",
+      "area": "Port Gellhorn",
+      "overview": "A point of interest to scan in Port Gellhorn.",
+      "guide": [
+        "Head to Port Gellhorn and look for Tucker's Citrus Farms Water Tower.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-sky-ride",
+      "name": "Sky Ride",
+      "group": "Point of interest",
+      "area": "Port Gellhorn",
+      "overview": "A point of interest to scan in Port Gellhorn.",
+      "guide": [
+        "Head to Port Gellhorn and look for Sky Ride.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-hoffman-observatory",
+      "name": "Hoffman Observatory",
+      "group": "Point of interest",
+      "area": "Port Gellhorn",
+      "overview": "A point of interest to scan in Port Gellhorn.",
+      "guide": [
+        "Head to Port Gellhorn and look for Hoffman Observatory.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-badger-r-d-tower",
+      "name": "Badger R&D Tower",
+      "group": "Landmark",
+      "area": "Leonida Keys",
+      "overview": "A landmark to scan in Leonida Keys.",
+      "guide": [
+        "Head to Leonida Keys and look for Badger R&D Tower.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-thicc-herbie",
+      "name": "Thicc Herbie",
+      "group": "Landmark",
+      "area": "Leonida Keys",
+      "overview": "A landmark to scan in Leonida Keys.",
+      "guide": [
+        "Head to Leonida Keys and look for Thicc Herbie.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-outlaw-s-cabin",
+      "name": "Outlaw's Cabin",
+      "group": "Landmark",
+      "area": "Mount Kalaga National Park",
+      "overview": "A landmark to scan in Mount Kalaga National Park.",
+      "guide": [
+        "Head to Mount Kalaga National Park and look for Outlaw's Cabin.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-bonanza-giant",
+      "name": "Bonanza Giant",
+      "group": "Landmark",
+      "area": "Mount Kalaga National Park",
+      "overview": "A landmark to scan in Mount Kalaga National Park.",
+      "guide": [
+        "Head to Mount Kalaga National Park and look for Bonanza Giant.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-tallaloko-amphitheater",
+      "name": "Tallaloko Amphitheater",
+      "group": "Landmark",
+      "area": "Mount Kalaga National Park",
+      "overview": "A landmark to scan in Mount Kalaga National Park.",
+      "guide": [
+        "Head to Mount Kalaga National Park and look for Tallaloko Amphitheater.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-grayson-cairns",
+      "name": "Grayson Cairns",
+      "group": "Landmark",
+      "area": "Mount Kalaga National Park",
+      "overview": "A landmark to scan in Mount Kalaga National Park.",
+      "guide": [
+        "Head to Mount Kalaga National Park and look for Grayson Cairns.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-old-goliath",
+      "name": "Old Goliath",
+      "group": "Landmark",
+      "area": "Ambrosia",
+      "overview": "A landmark to scan in Ambrosia.",
+      "guide": [
+        "Head to Ambrosia and look for Old Goliath.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-wild-hog-point-radar-base",
+      "name": "Wild Hog Point Radar Base",
+      "group": "Landmark",
+      "area": "Port Gellhorn",
+      "overview": "A landmark to scan in Port Gellhorn.",
+      "guide": [
+        "Head to Port Gellhorn and look for Wild Hog Point Radar Base.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-fleeca-field",
+      "name": "Fleeca Field",
+      "group": "Landmark",
+      "area": "Vice City",
+      "overview": "A landmark to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Fleeca Field.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-sahara-arena",
+      "name": "Sahara Arena",
+      "group": "Landmark",
+      "area": "Vice City",
+      "overview": "A landmark to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Sahara Arena.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-iaa-s-friends-of-freedom",
+      "name": "IAA's Friends of Freedom",
+      "group": "Landmark",
+      "area": "Vice City",
+      "overview": "A landmark to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for IAA's Friends of Freedom.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-aqua-stadium",
+      "name": "Aqua Stadium",
+      "group": "Landmark",
+      "area": "Vice City",
+      "overview": "A landmark to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Aqua Stadium.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-courtland-park-stadium",
+      "name": "Courtland Park Stadium",
+      "group": "Landmark",
+      "area": "Vice City",
+      "overview": "A landmark to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Courtland Park Stadium.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-pelican-valley-observation-tower",
+      "name": "Pelican Valley Observation Tower",
+      "group": "Landmark",
+      "area": "Grassrivers",
+      "overview": "A landmark to scan in Grassrivers.",
+      "guide": [
+        "Head to Grassrivers and look for Pelican Valley Observation Tower.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-vice-city-sign",
+      "name": "Vice City Sign",
+      "group": "Landmark",
+      "area": "Vice City",
+      "overview": "A landmark to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Vice City Sign.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-riquezas-keys-radome",
+      "name": "Riquezas Keys Radome",
+      "group": "Landmark",
+      "area": "Leonida Keys",
+      "overview": "A landmark to scan in Leonida Keys.",
+      "guide": [
+        "Head to Leonida Keys and look for Riquezas Keys Radome.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-st-lucia-lighthouse",
+      "name": "St Lucia Lighthouse",
+      "group": "Landmark",
+      "area": "Leonard County",
+      "overview": "A landmark to scan in Leonard County.",
+      "guide": [
+        "Head to Leonard County and look for St Lucia Lighthouse.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-unidentified-building",
+      "name": "Unidentified Building",
+      "group": "Landmark",
+      "area": "Leonard County",
+      "overview": "A landmark to scan in Leonard County.",
+      "guide": [
+        "Head to Leonard County and look for Unidentified Building.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-bobcat-key-experimental-dome",
+      "name": "Bobcat Key Experimental Dome",
+      "group": "Landmark",
+      "area": "Leonida Keys",
+      "overview": "A landmark to scan in Leonida Keys.",
+      "guide": [
+        "Head to Leonida Keys and look for Bobcat Key Experimental Dome.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-imperial-spanish-ruins",
+      "name": "Imperial Spanish Ruins",
+      "group": "Curiosity",
+      "area": "Mount Kalaga National Park",
+      "overview": "A curiosity to scan in Mount Kalaga National Park.",
+      "guide": [
+        "Head to Mount Kalaga National Park and look for Imperial Spanish Ruins.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-big-entrance",
+      "name": "Big Entrance",
+      "group": "Curiosity",
+      "area": "Vice City (Dalton Island)",
+      "overview": "A curiosity to scan in Vice City (Dalton Island).",
+      "guide": [
+        "Head to Vice City (Dalton Island) and look for Big Entrance.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-derelict-spy-vessel",
+      "name": "Derelict Spy Vessel",
+      "group": "Point of interest",
+      "area": "Leonida Keys",
+      "overview": "A point of interest to scan in Leonida Keys.",
+      "guide": [
+        "Head to Leonida Keys and look for Derelict Spy Vessel.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-hovercraft-crash",
+      "name": "Hovercraft Crash",
+      "group": "Point of interest",
+      "area": "Port Gellhorn",
+      "overview": "A point of interest to scan in Port Gellhorn.",
+      "guide": [
+        "Head to Port Gellhorn and look for Hovercraft Crash.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-wreck-of-the-meerwunder",
+      "name": "Wreck of the Meerwunder",
+      "group": "Point of interest",
+      "area": "Featherstone Islands",
+      "overview": "A point of interest to scan in Featherstone Islands.",
+      "guide": [
+        "Head to Featherstone Islands and look for Wreck of the Meerwunder.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-christmas-house",
+      "name": "Christmas House",
+      "group": "Curiosity",
+      "area": "Leonida Keys",
+      "overview": "A curiosity to scan in Leonida Keys.",
+      "guide": [
+        "Head to Leonida Keys and look for Christmas House.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-plunge-masters-deep-sea-chalet",
+      "name": "Plunge Masters Deep Sea Chalet",
+      "group": "Curiosity",
+      "area": "Leonida Keys",
+      "overview": "A curiosity to scan in Leonida Keys.",
+      "guide": [
+        "Head to Leonida Keys and look for Plunge Masters Deep Sea Chalet.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-abismo-key-carcass",
+      "name": "Abismo Key Carcass",
+      "group": "Curiosity",
+      "area": "Leonida Keys",
+      "overview": "A curiosity to scan in Leonida Keys.",
+      "guide": [
+        "Head to Leonida Keys and look for Abismo Key Carcass.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-promotional-sand-vehicles",
+      "name": "Promotional Sand Vehicles",
+      "group": "Curiosity",
+      "area": "Vice City",
+      "overview": "A curiosity to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Promotional Sand Vehicles.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-c0-b8-fairing",
+      "name": "C0-B8 Fairing",
+      "group": "Curiosity",
+      "area": "Featherstone Islands",
+      "overview": "A curiosity to scan in Featherstone Islands.",
+      "guide": [
+        "Head to Featherstone Islands and look for C0-B8 Fairing.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-c0-b8-engine",
+      "name": "C0-B8 Engine",
+      "group": "Curiosity",
+      "area": "Moreau",
+      "overview": "A curiosity to scan in Moreau.",
+      "guide": [
+        "Head to Moreau and look for C0-B8 Engine.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-c0-b8-debris",
+      "name": "C0-B8 Debris",
+      "group": "Curiosity",
+      "area": "Featherstone Islands",
+      "overview": "A curiosity to scan in Featherstone Islands.",
+      "guide": [
+        "Head to Featherstone Islands and look for C0-B8 Debris.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-intriguing-substance",
+      "name": "Intriguing Substance",
+      "group": "Curiosity",
+      "area": "Mount Kalaga National Park",
+      "overview": "A curiosity to scan in Mount Kalaga National Park.",
+      "guide": [
+        "Head to Mount Kalaga National Park and look for Intriguing Substance.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-pet-cemetery",
+      "name": "Pet Cemetery",
+      "group": "Curiosity",
+      "area": "Grayson",
+      "overview": "A curiosity to scan in Grayson.",
+      "guide": [
+        "Head to Grayson and look for Pet Cemetery.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-fairy-lane",
+      "name": "Fairy Lane",
+      "group": "Curiosity",
+      "area": "South West Lummox County",
+      "overview": "A curiosity to scan in South West Lummox County.",
+      "guide": [
+        "Head to South West Lummox County and look for Fairy Lane.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-lovers-lookout",
+      "name": "Lovers Lookout",
+      "group": "Curiosity",
+      "area": "Mount Kalaga National Park",
+      "overview": "A curiosity to scan in Mount Kalaga National Park.",
+      "guide": [
+        "Head to Mount Kalaga National Park and look for Lovers Lookout.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-spaceship-house",
+      "name": "Spaceship House",
+      "group": "Curiosity",
+      "area": "Ambrosia",
+      "overview": "A curiosity to scan in Ambrosia.",
+      "guide": [
+        "Head to Ambrosia and look for Spaceship House.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-dino-golf",
+      "name": "Dino Golf",
+      "group": "Curiosity",
+      "area": "Port Gellhorn",
+      "overview": "A curiosity to scan in Port Gellhorn.",
+      "guide": [
+        "Head to Port Gellhorn and look for Dino Golf.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-anti-sugar-residence",
+      "name": "Anti Sugar Residence",
+      "group": "Curiosity",
+      "area": "Ambrosia",
+      "overview": "A curiosity to scan in Ambrosia.",
+      "guide": [
+        "Head to Ambrosia and look for Anti Sugar Residence.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-deserted-home",
+      "name": "Deserted Home",
+      "group": "Curiosity",
+      "area": "Port Gellhorn",
+      "overview": "A curiosity to scan in Port Gellhorn.",
+      "guide": [
+        "Head to Port Gellhorn and look for Deserted Home.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-camp-moonflower",
+      "name": "Camp Moonflower",
+      "group": "Curiosity",
+      "area": "Port Gellhorn",
+      "overview": "A curiosity to scan in Port Gellhorn.",
+      "guide": [
+        "Head to Port Gellhorn and look for Camp Moonflower.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-mermaid-display",
+      "name": "Mermaid Display",
+      "group": "Curiosity",
+      "area": "Vice City",
+      "overview": "A curiosity to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Mermaid Display.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-unidentified-animal-pen-uap",
+      "name": "Unidentified Animal Pen (UAP)",
+      "group": "Curiosity",
+      "area": "Leonida Keys",
+      "overview": "A curiosity to scan in Leonida Keys.",
+      "guide": [
+        "Head to Leonida Keys and look for Unidentified Animal Pen (UAP).",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-wetman-bay-carcass",
+      "name": "Wetman Bay Carcass",
+      "group": "Curiosity",
+      "area": "Wetman Bay, Grassrivers",
+      "overview": "A curiosity to scan in Wetman Bay, Grassrivers.",
+      "guide": [
+        "Head to Wetman Bay, Grassrivers and look for Wetman Bay Carcass.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-dead-sharks",
+      "name": "Dead Sharks",
+      "group": "Curiosity",
+      "area": "Grassrivers",
+      "overview": "A curiosity to scan in Grassrivers.",
+      "guide": [
+        "Head to Grassrivers and look for Dead Sharks.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-vibrant-pond",
+      "name": "Vibrant Pond",
+      "group": "Curiosity",
+      "area": "Grassrivers",
+      "overview": "A curiosity to scan in Grassrivers.",
+      "guide": [
+        "Head to Grassrivers and look for Vibrant Pond.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-desert-island-piano",
+      "name": "Desert Island Piano",
+      "group": "Curiosity",
+      "area": "Shoeless Keys",
+      "overview": "A curiosity to scan in Shoeless Keys.",
+      "guide": [
+        "Head to Shoeless Keys and look for Desert Island Piano.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-goose-key-carcass",
+      "name": "Goose Key Carcass",
+      "group": "Curiosity",
+      "area": "Mile Zero Air Station, Leonida Keys",
+      "overview": "A curiosity to scan in Mile Zero Air Station, Leonida Keys.",
+      "guide": [
+        "Head to Mile Zero Air Station, Leonida Keys and look for Goose Key Carcass.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-halloween-house",
+      "name": "Halloween House",
+      "group": "Curiosity",
+      "area": "Leonida Keys",
+      "overview": "A curiosity to scan in Leonida Keys.",
+      "guide": [
+        "Head to Leonida Keys and look for Halloween House.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-fossilized-prints",
+      "name": "Fossilized Prints",
+      "group": "Curiosity",
+      "area": "Moreau",
+      "overview": "A curiosity to scan in Moreau.",
+      "guide": [
+        "Head to Moreau and look for Fossilized Prints.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-selkie-hole",
+      "name": "Selkie Hole",
+      "group": "Curiosity",
+      "area": "Port Gellhorn",
+      "overview": "A curiosity to scan in Port Gellhorn.",
+      "guide": [
+        "Head to Port Gellhorn and look for Selkie Hole.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-fingerpost",
+      "name": "Fingerpost",
+      "group": "Curiosity",
+      "area": "Permit Keys",
+      "overview": "A curiosity to scan in Permit Keys.",
+      "guide": [
+        "Head to Permit Keys and look for Fingerpost.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-beach-party-site",
+      "name": "Beach Party Site",
+      "group": "Curiosity",
+      "area": "Leonida Keys",
+      "overview": "A curiosity to scan in Leonida Keys.",
+      "guide": [
+        "Head to Leonida Keys and look for Beach Party Site.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-belville-topiary",
+      "name": "Belville Topiary",
+      "group": "Curiosity",
+      "area": "Leonard County",
+      "overview": "A curiosity to scan in Leonard County.",
+      "guide": [
+        "Head to Leonard County and look for Belville Topiary.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-no-flusher-homestead",
+      "name": "No Flusher Homestead",
+      "group": "Curiosity",
+      "area": "Grassrivers",
+      "overview": "A curiosity to scan in Grassrivers.",
+      "guide": [
+        "Head to Grassrivers and look for No Flusher Homestead.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-triangler-sculpture",
+      "name": "Triangler Sculpture",
+      "group": "Sculpture",
+      "area": "Corsair Key",
+      "overview": "A sculpture to scan in Corsair Key.",
+      "guide": [
+        "Head to Corsair Key and look for Triangler Sculpture.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-pixel-fountain",
+      "name": "Pixel Fountain",
+      "group": "Sculpture",
+      "area": "Vice City",
+      "overview": "A sculpture to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Pixel Fountain.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-neptune-rises",
+      "name": "Neptune Rises",
+      "group": "Sculpture",
+      "area": "Washington Beach",
+      "overview": "A sculpture to scan in Washington Beach.",
+      "guide": [
+        "Head to Washington Beach and look for Neptune Rises.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-vice-museum-of-art-sculpture",
+      "name": "Vice Museum of Art Sculpture",
+      "group": "Sculpture",
+      "area": "Vice City",
+      "overview": "A sculpture to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Vice Museum of Art Sculpture.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-princess-robot-bubblegum-statue",
+      "name": "Princess Robot Bubblegum Statue",
+      "group": "Sculpture",
+      "area": "Washington Beach (Y Hotel)",
+      "overview": "A sculpture to scan in Washington Beach (Y Hotel).",
+      "guide": [
+        "Head to Washington Beach (Y Hotel) and look for Princess Robot Bubblegum Statue.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-monument-of-leonidan-supremacy",
+      "name": "Monument of Leonidan Supremacy",
+      "group": "Sculpture",
+      "area": "Port Gellhorn",
+      "overview": "A sculpture to scan in Port Gellhorn.",
+      "guide": [
+        "Head to Port Gellhorn and look for Monument of Leonidan Supremacy.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-fatal-incursion-plaque",
+      "name": "Fatal Incursion Plaque",
+      "group": "Point of interest",
+      "area": "Leonida Keys",
+      "overview": "A point of interest to scan in Leonida Keys.",
+      "guide": [
+        "Head to Leonida Keys and look for Fatal Incursion Plaque.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-grassrivers-visitor-center-statue",
+      "name": "Grassrivers Visitor Center Statue",
+      "group": "Point of interest",
+      "area": "Leonida Keys",
+      "overview": "A point of interest to scan in Leonida Keys.",
+      "guide": [
+        "Head to Leonida Keys and look for Grassrivers Visitor Center Statue.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-blanco-memorial",
+      "name": "Blanco Memorial",
+      "group": "Point of interest",
+      "area": "Vice City",
+      "overview": "A point of interest to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Blanco Memorial.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-gimme-all-your-oil",
+      "name": "Gimme All Your Oil",
+      "group": "Point of interest",
+      "area": "Vice City",
+      "overview": "A point of interest to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Gimme All Your Oil.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-junkyard-t-rex",
+      "name": "Junkyard T-Rex",
+      "group": "Point of interest",
+      "area": "Mount Kalaga National Park",
+      "overview": "A point of interest to scan in Mount Kalaga National Park.",
+      "guide": [
+        "Head to Mount Kalaga National Park and look for Junkyard T-Rex.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-large-lure",
+      "name": "Large Lure",
+      "group": "Point of interest",
+      "area": "Ocean Beach",
+      "overview": "A point of interest to scan in Ocean Beach.",
+      "guide": [
+        "Head to Ocean Beach and look for Large Lure.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-the-wonder-whale",
+      "name": "The Wonder Whale",
+      "group": "Point of interest",
+      "area": "Leonida Keys",
+      "overview": "A point of interest to scan in Leonida Keys.",
+      "guide": [
+        "Head to Leonida Keys and look for The Wonder Whale.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-catalan-blvd-garden",
+      "name": "Catalan Blvd Garden",
+      "group": "Point of interest",
+      "area": "Vice City",
+      "overview": "A point of interest to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Catalan Blvd Garden.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-leonida-snow",
+      "name": "Leonida Snow",
+      "group": "Sculpture",
+      "area": "Vice City",
+      "overview": "A sculpture to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Leonida Snow.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-flam-gummies",
+      "name": "Flam Gummies",
+      "group": "Sculpture",
+      "area": "Vice City",
+      "overview": "A sculpture to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Flam Gummies.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-colossus",
+      "name": "Colossus",
+      "group": "Sculpture",
+      "area": "Vice City",
+      "overview": "A sculpture to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Colossus.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-the-grand-turkey-of-capri",
+      "name": "The Grand Turkey of Capri",
+      "group": "Sculpture",
+      "area": "Leonida Keys",
+      "overview": "A sculpture to scan in Leonida Keys.",
+      "guide": [
+        "Head to Leonida Keys and look for The Grand Turkey of Capri.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-chariot-to-valhalla",
+      "name": "Chariot to Valhalla",
+      "group": "Sculpture",
+      "area": "Lummox County",
+      "overview": "A sculpture to scan in Lummox County.",
+      "guide": [
+        "Head to Lummox County and look for Chariot to Valhalla.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-mother-rushwood",
+      "name": "Mother Rushwood",
+      "group": "Sculpture",
+      "area": "Mount Kalaga National Park",
+      "overview": "A sculpture to scan in Mount Kalaga National Park.",
+      "guide": [
+        "Head to Mount Kalaga National Park and look for Mother Rushwood.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-buckskin-swamp-totem",
+      "name": "Buckskin Swamp Totem",
+      "group": "Sculpture",
+      "area": "Port Gellhorn",
+      "overview": "A sculpture to scan in Port Gellhorn.",
+      "guide": [
+        "Head to Port Gellhorn and look for Buckskin Swamp Totem.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-thrillbilly-mascot",
+      "name": "Thrillbilly Mascot",
+      "group": "Sculpture",
+      "area": "Port Gellhorn",
+      "overview": "A sculpture to scan in Port Gellhorn.",
+      "guide": [
+        "Head to Port Gellhorn and look for Thrillbilly Mascot.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-monument-of-leonida",
+      "name": "Monument of Leonida",
+      "group": "Sculpture",
+      "area": "Port Gellhorn",
+      "overview": "A sculpture to scan in Port Gellhorn.",
+      "guide": [
+        "Head to Port Gellhorn and look for Monument of Leonida.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-banana-hole",
+      "name": "Banana Hole",
+      "group": "No Flusher Tag",
+      "area": "Vice City",
+      "overview": "A no flusher tag to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Banana Hole.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "No Flusher tags also start Dr. Merle's side quest."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-washington-beach-manhole",
+      "name": "Washington Beach Manhole",
+      "group": "No Flusher Tag",
+      "area": "Vice City",
+      "overview": "A no flusher tag to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Washington Beach Manhole.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "No Flusher tags also start Dr. Merle's side quest."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-sea-scoop-cafe",
+      "name": "Sea Scoop Cafe",
+      "group": "No Flusher Tag",
+      "area": "Vice City",
+      "overview": "A no flusher tag to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Sea Scoop Cafe.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "No Flusher tags also start Dr. Merle's side quest."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-wash-haus",
+      "name": "Wash Haus",
+      "group": "No Flusher Tag",
+      "area": "Washington Beach",
+      "overview": "A no flusher tag to scan in Washington Beach.",
+      "guide": [
+        "Head to Washington Beach and look for Wash Haus.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "No Flusher tags also start Dr. Merle's side quest."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-the-buckingham",
+      "name": "The Buckingham",
+      "group": "No Flusher Tag",
+      "area": "Vice City",
+      "overview": "A no flusher tag to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for The Buckingham.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "No Flusher tags also start Dr. Merle's side quest."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-rocco-rich",
+      "name": "Rocco Rich",
+      "group": "No Flusher Tag",
+      "area": "Vice City",
+      "overview": "A no flusher tag to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Rocco Rich.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "No Flusher tags also start Dr. Merle's side quest."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-aural-expert",
+      "name": "Aural Expert",
+      "group": "No Flusher Tag",
+      "area": "Vice City",
+      "overview": "A no flusher tag to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Aural Expert.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "No Flusher tags also start Dr. Merle's side quest."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-legendary-custom-jewelry",
+      "name": "Legendary Custom Jewelry",
+      "group": "No Flusher Tag",
+      "area": "Vice City",
+      "overview": "A no flusher tag to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Legendary Custom Jewelry.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "No Flusher tags also start Dr. Merle's side quest."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-ring-of-fire-chili-house",
+      "name": "Ring of Fire Chili House",
+      "group": "No Flusher Tag",
+      "area": "Vice City",
+      "overview": "A no flusher tag to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Ring of Fire Chili House.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "No Flusher tags also start Dr. Merle's side quest."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-ring-of-fire-electric-box",
+      "name": "Ring of Fire Electric Box",
+      "group": "No Flusher Tag",
+      "area": "Vice City",
+      "overview": "A no flusher tag to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Ring of Fire Electric Box.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "No Flusher tags also start Dr. Merle's side quest."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-whs-ocean-beach",
+      "name": "WHS Ocean Beach",
+      "group": "No Flusher Tag",
+      "area": "Vice City",
+      "overview": "A no flusher tag to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for WHS Ocean Beach.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "No Flusher tags also start Dr. Merle's side quest."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-easy-electronics",
+      "name": "Easy Electronics",
+      "group": "No Flusher Tag",
+      "area": "Vice City",
+      "overview": "A no flusher tag to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Easy Electronics.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "No Flusher tags also start Dr. Merle's side quest."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-hotel-sapphire",
+      "name": "Hotel Sapphire",
+      "group": "No Flusher Tag",
+      "area": "Vice City",
+      "overview": "A no flusher tag to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Hotel Sapphire.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "No Flusher tags also start Dr. Merle's side quest."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-portside-lane",
+      "name": "Portside Lane",
+      "group": "No Flusher Tag",
+      "area": "Vice City",
+      "overview": "A no flusher tag to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Portside Lane.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "No Flusher tags also start Dr. Merle's side quest."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-mariposa-ave",
+      "name": "Mariposa Ave",
+      "group": "No Flusher Tag",
+      "area": "Vice City",
+      "overview": "A no flusher tag to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Mariposa Ave.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "No Flusher tags also start Dr. Merle's side quest."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-mariana-county-billboard",
+      "name": "Mariana County Billboard",
+      "group": "Peewees Billboard",
+      "area": "Grassrivers / North Mariana County",
+      "overview": "A peewees billboard to scan in Grassrivers / North Mariana County.",
+      "guide": [
+        "Head to Grassrivers / North Mariana County and look for Mariana County Billboard.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-vice-dale-billboard",
+      "name": "Vice-Dale Billboard",
+      "group": "Peewees Billboard",
+      "area": "Vice City",
+      "overview": "A peewees billboard to scan in Vice City.",
+      "guide": [
+        "Head to Vice City and look for Vice-Dale Billboard.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-leonard-county-billboard",
+      "name": "Leonard County Billboard",
+      "group": "Peewees Billboard",
+      "area": "Leonard County",
+      "overview": "A peewees billboard to scan in Leonard County.",
+      "guide": [
+        "Head to Leonard County and look for Leonard County Billboard.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    },
+    {
+      "id": "waink-lummox-county-billboard",
+      "name": "Lummox County Billboard",
+      "group": "Peewees Billboard",
+      "area": "Mount Kalaga National Park",
+      "overview": "A peewees billboard to scan in Mount Kalaga National Park.",
+      "guide": [
+        "Head to Mount Kalaga National Park and look for Lummox County Billboard.",
+        "Open the WAiNK app on the phone when the prompt shows and scan it.",
+        "Scanned spots show up under Progress in the pause menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/waink-scans-checklist/"
+      ]
+    }
+  ]
+}

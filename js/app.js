@@ -20,19 +20,31 @@
   }
 
   // ---------- progress maths ----------
-  function catProgress(cat, prof) {
-    let done = 0, total = 0;
-    cat.items.forEach((it) => {
-      if (it.type === 'counter') {
-        const goal = it.target || it.total;
-        total += goal;
-        done += Math.min(P.count(it.id, prof), goal);
-      } else {
-        total += 1;
-        if (P.isDone(it.id, prof)) done += 1;
-      }
+  // Counter value: either typed in by the player, or worked out from other ticks (auto)
+  function countOf(it, prof) {
+    const a = it.auto;
+    if (!a) return P.count(it.id, prof);
+    let n = 0;
+    const cats = a.categories || (a.category ? [a.category] : []);
+    cats.forEach((cid) => {
+      const cat = categories.find((c) => c.category === cid);
+      if (cat) cat.items.forEach((x) => { if (x.type !== 'counter' && (!a.type || x.type === a.type) && P.isDone(x.id, prof)) n++; });
     });
-    return { done, total, pct: total ? Math.round((done / total) * 100) : 0 };
+    (a.counters || (a.counter ? [a.counter] : [])).forEach((cid) => { if (itemIndex[cid]) n += P.count(cid, prof); });
+    return n;
+  }
+  const goalOf = (it) => it.target || it.total;
+  const isComplete = (it, prof) => (it.type === 'counter' ? countOf(it, prof) >= goalOf(it) : P.isDone(it.id, prof));
+
+  // Each entry is worth 1; counters count as the fraction done toward their goal
+  function catProgress(cat, prof) {
+    let done = 0, frac = 0;
+    cat.items.forEach((it) => {
+      if (isComplete(it, prof)) done += 1;
+      frac += it.type === 'counter' ? Math.min(countOf(it, prof) / goalOf(it), 1) : (P.isDone(it.id, prof) ? 1 : 0);
+    });
+    const total = cat.items.length;
+    return { done, total, pct: total ? Math.floor((frac / total) * 100) : 0 };
   }
   function missProgress(prof) {
     let done = 0, total = 0;
@@ -113,18 +125,18 @@
 
   function renderCategory(cat) {
     const f = ui.filters[cat.category] = ui.filters[cat.category] || { q: '', group: '', status: 'all', chapter: '' };
-    const groupKey = cat.items.some((i) => i.region) ? 'region' : cat.items.some((i) => i.character) ? 'character' : cat.items.some((i) => i.set) ? 'set' : 'area';
+    const groupKey = cat.items.some((i) => i.group) ? 'group' : cat.items.some((i) => i.region) ? 'region' : cat.items.some((i) => i.character) ? 'character' : cat.items.some((i) => i.set) ? 'set' : 'area';
     const groups = [...new Set(cat.items.map((i) => i[groupKey]).filter(Boolean))].sort();
     const chapters = [...new Set(cat.items.map((i) => i.chapter).filter(Boolean))].sort();
     const p = catProgress(cat);
     const items = cat.items.filter((it) => {
       if (f.group && it[groupKey] !== f.group) return false;
       if (f.chapter && String(it.chapter) !== f.chapter) return false;
-      const done = it.type === 'counter' ? P.count(it.id) >= (it.target || it.total) : P.isDone(it.id);
+      const done = isComplete(it);
       if (f.status === 'todo' && done) return false;
       if (f.status === 'done' && !done) return false;
       if (f.q) {
-        const hay = [it.name, it.area, it.region, it.character, it.set, it.overview].join(' ').toLowerCase();
+        const hay = [it.name, it.group, it.area, it.region, it.character, it.set, it.overview].join(' ').toLowerCase();
         if (!hay.includes(f.q.toLowerCase())) return false;
       }
       return true;
@@ -137,7 +149,7 @@
         <p>${esc(cat.description)}</p>
         <div class="filters">
           <input type="search" id="fq" placeholder="Search…" value="${esc(f.q)}">
-          <select id="fg"><option value="">All ${groupKey === 'set' ? 'sets' : groupKey + 's'}</option>
+          <select id="fg"><option value="">All ${esc(groupKey === 'set' ? 'sets' : (groupKey === 'group' ? (cat.groupLabel || 'group') : groupKey) + 's')}</option>
             ${groups.map((g) => `<option ${g === f.group ? 'selected' : ''}>${esc(g)}</option>`).join('')}</select>
           ${chapters.length ? `<select id="fc"><option value="">All chapters</option>
             ${chapters.map((c) => `<option value="${c}" ${String(c) === f.chapter ? 'selected' : ''}>Chapter ${c}</option>`).join('')}</select>` : ''}
@@ -167,8 +179,9 @@
 
   function itemCard(it) {
     const isCounter = it.type === 'counter';
-    const done = isCounter ? P.count(it.id) >= (it.target || it.total) : P.isDone(it.id);
+    const done = isComplete(it);
     const badges = [];
+    if (it.group) badges.push(it.group);
     if (it.region) badges.push(it.region);
     if (it.area) badges.push('📍 ' + it.area);
     if (it.set && it.type !== 'set') badges.push('🃏 ' + it.set);
@@ -177,10 +190,13 @@
     if (it.playable) badges.push(it.playable + ' only');
     const miss = it.missable ? `<div class="missable">⚠️ Missable: finish in Chapter ${it.missable.chapter} before <b>${esc(it.missable.before)}</b>${it.missable.note ? '. ' + esc(it.missable.note) : ''}</div>` : '';
     const hasPin = it.map || P.pin(it.id);
-    const control = isCounter
+    const goalTxt = it.target && it.target !== it.total ? ` <small class="muted">(${it.target.toLocaleString()} for 100%)</small>` : '';
+    const control = isCounter && it.auto
+      ? `<div class="counter"><b>${countOf(it).toLocaleString()}</b><span>/ ${goalOf(it).toLocaleString()} needed</span> <span class="auto" title="Filled in from what you tick in the other sections">AUTO</span></div>`
+      : isCounter
       ? `<div class="counter"><button data-dec="${it.id}">−</button>
            <input type="number" min="0" max="${it.total}" value="${P.count(it.id)}" data-count="${it.id}">
-           <span>/ ${it.total}${it.target && it.target !== it.total ? ` <small class="muted">(${it.target} for 100%)</small>` : ''}</span>
+           <span>/ ${it.total.toLocaleString()}${goalTxt}</span>
            <button data-inc="${it.id}">+</button></div>`
       : `<input type="checkbox" class="check" data-toggle="${it.id}" ${done ? 'checked' : ''} aria-label="Mark ${esc(it.name)} done">`;
     return `<article class="item ${done ? 'done' : ''}" id="item-${it.id}">
@@ -199,7 +215,7 @@
           </details>
           <div class="item-actions">
             ${hasPin ? `<button data-showmap="${it.id}">📍 Show on map</button>` : ''}
-            <button data-place="${it.id}">${hasPin ? 'Move my pin' : '➕ Add a map pin'}</button>
+            ${isCounter ? '' : `<button data-place="${it.id}">${hasPin ? 'Move my pin' : '➕ Add a map pin'}</button>`}
           </div>
         </div>
       </div>
@@ -328,7 +344,7 @@
       c.items.forEach((it) => {
         const xy = P.pin(it.id) || it.map;
         if (!xy) return;
-        const done = it.type === 'counter' ? P.count(it.id) >= (it.target || it.total) : P.isDone(it.id);
+        const done = isComplete(it);
         if (ui.hideDone && done) return;
         n++;
         const icon = L.divIcon({ className: 'pin' + (done ? ' pin-done' : '') + (P.pin(it.id) ? ' pin-mine' : ''), html: `<span>${c.icon || '•'}</span>`, iconSize: [30, 30], iconAnchor: [15, 15] });

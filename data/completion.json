@@ -1,0 +1,613 @@
+{
+  "category": "completion",
+  "title": "100% Checklist",
+  "icon": "💯",
+  "groupLabel": "section",
+  "description": "Every 100% requirement except the main story (91 story missions also count, but this site leaves the story out). Lines marked AUTO fill in from what you tick elsewhere on the site.",
+  "items": [
+    {
+      "id": "req-optional-tasks",
+      "name": "Optional Tasks",
+      "type": "counter",
+      "group": "Crime & Jobs",
+      "total": 100,
+      "target": 100,
+      "overview": "Optional missions, side quests, odd jobs and Strangers & Freaks. Need 100.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "Optional missions, side quests, odd jobs and Strangers & Freaks."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-gang-operations",
+      "name": "Gang Operations",
+      "type": "counter",
+      "group": "Crime & Jobs",
+      "total": 39,
+      "target": 39,
+      "overview": "Need 39 of 39.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-bank-jobs",
+      "name": "Bank Jobs",
+      "type": "counter",
+      "group": "Crime & Jobs",
+      "total": 22,
+      "target": 22,
+      "overview": "Need 22 of 22.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-payday-loan-jobs",
+      "name": "Payday Loan Jobs",
+      "type": "counter",
+      "group": "Crime & Jobs",
+      "total": 7,
+      "target": 7,
+      "overview": "Need 7 of 7.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-smash-n-grabs",
+      "name": "Smash 'N' Grabs",
+      "type": "counter",
+      "group": "Crime & Jobs",
+      "total": 35,
+      "target": 34,
+      "overview": "Pawn shops and jewelry stores, including the back room safe. Need 34 of 35.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "Pawn shops and jewelry stores, including the back room safe."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-stick-ups",
+      "name": "Stick Ups",
+      "type": "counter",
+      "group": "Crime & Jobs",
+      "total": 91,
+      "target": 50,
+      "overview": "Convenience, liquor and fast food stores. Need 50 of 91.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "Convenience, liquor and fast food stores."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-vaults-hit",
+      "name": "Vaults Hit",
+      "type": "counter",
+      "group": "Crime & Jobs",
+      "total": 8,
+      "target": 8,
+      "overview": "All large bank vaults. Need 8 of 8.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "All large bank vaults."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-narcotics-fenced",
+      "name": "Narcotics Fenced ($)",
+      "type": "counter",
+      "group": "Fencing ($)",
+      "total": 100000,
+      "target": 100000,
+      "overview": "Dollar value sold to a fence. Need 100,000.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "Dollar value sold to a fence."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-jewelry-fenced",
+      "name": "Jewelry Fenced ($)",
+      "type": "counter",
+      "group": "Fencing ($)",
+      "total": 100000,
+      "target": 100000,
+      "overview": "Dollar value sold to a fence. Need 100,000.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "Dollar value sold to a fence."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-marked-bills-fenced",
+      "name": "Marked Bills Fenced ($)",
+      "type": "counter",
+      "group": "Fencing ($)",
+      "total": 250000,
+      "target": 250000,
+      "overview": "From banks and payday loan jobs. Need 250,000.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "From banks and payday loan jobs."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-vehicles-fenced",
+      "name": "Vehicles Fenced ($)",
+      "type": "counter",
+      "group": "Fencing ($)",
+      "total": 200000,
+      "target": 200000,
+      "overview": "Stolen vehicles sold. Need 200,000.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "Stolen vehicles sold."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-kenton-sets",
+      "name": "Kenton Sets",
+      "type": "counter",
+      "group": "Exploration",
+      "total": 7,
+      "target": 5,
+      "overview": "Need 5 of 7.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ],
+      "auto": {
+        "counter": "cnt-kenton-sets"
+      }
+    },
+    {
+      "id": "req-collectible-card-sets",
+      "name": "Collectible Card Sets",
+      "type": "counter",
+      "group": "Exploration",
+      "total": 18,
+      "target": 15,
+      "overview": "Only complete sets count. Need 15 of 18.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "Only complete sets count."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ],
+      "auto": {
+        "category": "collectible-cards",
+        "type": "set"
+      }
+    },
+    {
+      "id": "req-waink-locations",
+      "name": "WAiNK Locations",
+      "type": "counter",
+      "group": "Exploration",
+      "total": 108,
+      "target": 100,
+      "overview": "Need 100 of 108.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ],
+      "auto": {
+        "category": "waink"
+      }
+    },
+    {
+      "id": "req-underwater-discoveries",
+      "name": "Underwater Discoveries",
+      "type": "counter",
+      "group": "Exploration",
+      "total": 33,
+      "target": 33,
+      "overview": "Need 33 of 33.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ],
+      "auto": {
+        "counter": "cnt-underwater-discoveries"
+      }
+    },
+    {
+      "id": "req-magazines-books-comics",
+      "name": "Magazines, Books & Comics",
+      "type": "counter",
+      "group": "Exploration",
+      "total": 34,
+      "target": 30,
+      "overview": "Need 30 of 34.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ],
+      "auto": {
+        "counter": "cnt-magazines-books-comics"
+      }
+    },
+    {
+      "id": "req-meditation-spots",
+      "name": "Meditation Spots",
+      "type": "counter",
+      "group": "Exploration",
+      "total": 18,
+      "target": 15,
+      "overview": "Need 15 of 18.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ],
+      "auto": {
+        "counter": "cnt-meditation-spots"
+      }
+    },
+    {
+      "id": "req-cocaine-flamingos",
+      "name": "Cocaine Flamingos",
+      "type": "counter",
+      "group": "Exploration",
+      "total": 125,
+      "target": 100,
+      "overview": "Need 100 of 125.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ],
+      "auto": {
+        "counter": "cnt-cocaine-flamingos"
+      }
+    },
+    {
+      "id": "req-unique-playlists",
+      "name": "Unique Playlists",
+      "type": "counter",
+      "group": "Exploration",
+      "total": 2,
+      "target": 2,
+      "overview": "Need 2 of 2.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ],
+      "auto": {
+        "counter": "cnt-unique-playlists"
+      }
+    },
+    {
+      "id": "req-discovered-styles",
+      "name": "Discovered Styles",
+      "type": "counter",
+      "group": "Exploration",
+      "total": 79,
+      "target": 70,
+      "overview": "Need 70 of 79.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ],
+      "auto": {
+        "counter": "cnt-discovered-styles"
+      }
+    },
+    {
+      "id": "req-unique-races-won",
+      "name": "Unique Races Won",
+      "type": "counter",
+      "group": "Activities",
+      "total": 40,
+      "target": 30,
+      "overview": "Need 30 of 40.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-race-challenges-gold",
+      "name": "Race Challenges (gold)",
+      "type": "counter",
+      "group": "Activities",
+      "total": 13,
+      "target": 10,
+      "overview": "Need 10 of 13.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-shooting-ranges-gold",
+      "name": "Shooting Ranges (gold)",
+      "type": "counter",
+      "group": "Activities",
+      "total": 42,
+      "target": 42,
+      "overview": "Need 42 of 42.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-video-games",
+      "name": "Video Games",
+      "type": "counter",
+      "group": "Activities",
+      "total": 4,
+      "target": 4,
+      "overview": "Starting each one is enough. Need 4 of 4.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "Starting each one is enough."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-pool-opponents-beaten",
+      "name": "Pool Opponents Beaten",
+      "type": "counter",
+      "group": "Activities",
+      "total": 7,
+      "target": 5,
+      "overview": "Need 5 of 7.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-mini-golf-courses",
+      "name": "Mini Golf Courses",
+      "type": "counter",
+      "group": "Activities",
+      "total": 3,
+      "target": 2,
+      "overview": "Full-size golf doesn't count. Need 2 of 3.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "Full-size golf doesn't count."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-basketball-hoops",
+      "name": "Basketball Hoops",
+      "type": "counter",
+      "group": "Activities",
+      "total": 100,
+      "target": 90,
+      "overview": "Score at different hoops. Need 90 of 100.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "Score at different hoops."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-drone-time-trials",
+      "name": "Drone Time Trials",
+      "type": "counter",
+      "group": "Activities",
+      "total": 42,
+      "target": 42,
+      "overview": "Top Fun Drones. Need 42 of 42.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "Top Fun Drones."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-stunts",
+      "name": "Stunts",
+      "type": "counter",
+      "group": "Activities",
+      "total": 397,
+      "target": 300,
+      "overview": "Any mix of stunt jumps, BASE jumps, Knife Flights and Under the Bridge. Need 300 of 397.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "Any mix of stunt jumps, BASE jumps, Knife Flights and Under the Bridge."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ],
+      "auto": {
+        "categories": [
+          "stunt-jumps",
+          "base-jumps"
+        ],
+        "counters": [
+          "cnt-knife-flights",
+          "cnt-under-the-bridge"
+        ]
+      }
+    },
+    {
+      "id": "req-challenges",
+      "name": "Challenges",
+      "type": "counter",
+      "group": "Activities",
+      "total": 80,
+      "target": 70,
+      "overview": "From the Progress menu. Need 70 of 80.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "From the Progress menu."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-bret-s-target-decks",
+      "name": "Bret's Target Decks",
+      "type": "counter",
+      "group": "Activities",
+      "total": 15,
+      "target": 15,
+      "overview": "Jason only. Need 15 of 15.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "Jason only."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-base-model-vehicles-scanned",
+      "name": "Base Model Vehicles Scanned",
+      "type": "counter",
+      "group": "Discovery",
+      "total": 277,
+      "target": 200,
+      "overview": "Scan with WAiNK. Standout vehicles don't count. Need 200 of 277.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "Scan with WAiNK. Standout vehicles don't count."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-standard-issue-weapons",
+      "name": "Standard Issue Weapons",
+      "type": "counter",
+      "group": "Discovery",
+      "total": 66,
+      "target": 50,
+      "overview": "Hold each one once. Unique weapons don't count. Need 50 of 66.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "Hold each one once. Unique weapons don't count."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ]
+    },
+    {
+      "id": "req-animals-studied",
+      "name": "Animals Studied",
+      "type": "counter",
+      "group": "Discovery",
+      "total": 255,
+      "target": 100,
+      "overview": "Study through binoculars; no hunting needed. Need 100 of 255.",
+      "guide": [
+        "Check your exact count in the pause menu under Progress.",
+        "Study through binoculars; no hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.gtabites.com/guides/gta-6-100-percent-completion"
+      ],
+      "auto": {
+        "category": "animals"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4023 @@
+{
+  "category": "animals",
+  "title": "Animals Studied",
+  "icon": "🦩",
+  "groupLabel": "category",
+  "description": "258 animals from community lists (the in-game logbook has 255). Study 100 for 100%. Some names here may differ slightly from the logbook.",
+  "items": [
+    {
+      "id": "animal-deer",
+      "name": "Deer",
+      "group": "Mammals",
+      "overview": "Found around: Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-wild-boar",
+      "name": "Wild Boar",
+      "group": "Mammals",
+      "overview": "Found around: Mount Kalaga National Park, Leonida Keys.",
+      "guide": [
+        "Look in: Mount Kalaga National Park, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-leonida-panther",
+      "name": "Leonida Panther",
+      "group": "Mammals",
+      "overview": "Found around: Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-whitetail-doe",
+      "name": "Whitetail Doe",
+      "group": "Mammals",
+      "overview": "Found around: Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-whitetail-buck",
+      "name": "Whitetail Buck",
+      "group": "Mammals",
+      "overview": "Found around: Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-eastern-spotted-skunk",
+      "name": "Eastern Spotted Skunk",
+      "group": "Mammals",
+      "overview": "Found around: Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-nutria",
+      "name": "Nutria",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn, Grassrivers.",
+      "guide": [
+        "Look in: Port Gellhorn, Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-nine-banded-armadillo",
+      "name": "Nine-banded Armadillo",
+      "group": "Mammals",
+      "overview": "Found around: Mount Kalaga National Park, Port Gellhorn.",
+      "guide": [
+        "Look in: Mount Kalaga National Park, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-rhesus-macaque",
+      "name": "Rhesus Macaque",
+      "group": "Mammals",
+      "overview": "Found around: Vice City.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-northern-raccoon",
+      "name": "Northern Raccoon",
+      "group": "Mammals",
+      "overview": "Found around: Vice City, Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Vice City, Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-eastern-cottontail-rabbit",
+      "name": "Eastern Cottontail Rabbit",
+      "group": "Mammals",
+      "overview": "Found around: Mount Kalaga National Park, Port Gellhorn.",
+      "guide": [
+        "Look in: Mount Kalaga National Park, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-bengal-cat",
+      "name": "Bengal Cat",
+      "group": "Mammals",
+      "overview": "Found around: Residential streets.",
+      "guide": [
+        "Look in: Residential streets.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-pit-bull-terrier",
+      "name": "American Pit Bull Terrier",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn, Vice City, Ambrosia.",
+      "guide": [
+        "Look in: Port Gellhorn, Vice City, Ambrosia.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-foxhound",
+      "name": "American Foxhound",
+      "group": "Mammals",
+      "overview": "Found around: Leonida Keys, Port Gellhorn.",
+      "guide": [
+        "Look in: Leonida Keys, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-labrador-retriever",
+      "name": "Labrador Retriever",
+      "group": "Mammals",
+      "overview": "Found around: Leonida Keys, Vice City.",
+      "guide": [
+        "Look in: Leonida Keys, Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-black-bear",
+      "name": "American Black Bear",
+      "group": "Mammals",
+      "overview": "Found around: Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-northern-coyote",
+      "name": "Northern Coyote",
+      "group": "Mammals",
+      "overview": "Found around: Leonida Keys, Port Gellhorn, Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Leonida Keys, Port Gellhorn, Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-spotted-wild-boar",
+      "name": "Spotted Wild Boar",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn, Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Port Gellhorn, Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-bengal-tiger",
+      "name": "Bengal Tiger",
+      "group": "Mammals",
+      "overview": "Found around: Vice City (Wildland Zoo, Waxman Island).",
+      "guide": [
+        "Look in: Vice City (Wildland Zoo, Waxman Island).",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-polar-bear",
+      "name": "Polar Bear",
+      "group": "Mammals",
+      "overview": "Found around: Vice City (highway encounter). A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Vice City (highway encounter).",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-balinese",
+      "name": "Balinese",
+      "group": "Mammals",
+      "overview": "Found around: Leonida residential areas.",
+      "guide": [
+        "Look in: Leonida residential areas.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-calico",
+      "name": "Calico",
+      "group": "Mammals",
+      "overview": "Found around: Leonida towns.",
+      "guide": [
+        "Look in: Leonida towns.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-ginger-longhair",
+      "name": "Ginger Longhair",
+      "group": "Mammals",
+      "overview": "Found around: Leonida city centers.",
+      "guide": [
+        "Look in: Leonida city centers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-ginger-tabby",
+      "name": "Ginger Tabby",
+      "group": "Mammals",
+      "overview": "Found around: Leonida towns.",
+      "guide": [
+        "Look in: Leonida towns.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-striped-tabby",
+      "name": "Striped Tabby",
+      "group": "Mammals",
+      "overview": "Found around: Leonida towns.",
+      "guide": [
+        "Look in: Leonida towns.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-doberman-pinscher",
+      "name": "Doberman Pinscher",
+      "group": "Mammals",
+      "overview": "Found around: Vice City, Leonard County, Grassrivers.",
+      "guide": [
+        "Look in: Vice City, Leonard County, Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-german-shepherd",
+      "name": "German Shepherd",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn, Vice City.",
+      "guide": [
+        "Look in: Port Gellhorn, Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-gloriana-dog",
+      "name": "Gloriana Dog",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn, Vice City, Leonida Keys.",
+      "guide": [
+        "Look in: Port Gellhorn, Vice City, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-rottweiler",
+      "name": "Rottweiler",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn, Leonida Keys.",
+      "guide": [
+        "Look in: Port Gellhorn, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-leonida-bobcat",
+      "name": "Leonida Bobcat",
+      "group": "Mammals",
+      "overview": "Found around: Leonida Keys, Port Gellhorn, Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Leonida Keys, Port Gellhorn, Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-red-fox",
+      "name": "American Red Fox",
+      "group": "Mammals",
+      "overview": "Found around: Mount Kalaga National Park, Port Gellhorn.",
+      "guide": [
+        "Look in: Mount Kalaga National Park, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-gray-fox",
+      "name": "Gray Fox",
+      "group": "Mammals",
+      "overview": "Found around: Leonida Keys, Grassrivers, Vice City.",
+      "guide": [
+        "Look in: Leonida Keys, Grassrivers, Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-eastern-gray-squirrel",
+      "name": "Eastern Gray Squirrel",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn, Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Port Gellhorn, Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-round-tailed-muskrat",
+      "name": "Round-Tailed Muskrat",
+      "group": "Mammals",
+      "overview": "Found around: Grassrivers.",
+      "guide": [
+        "Look in: Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-white-river-otter",
+      "name": "White River Otter",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn, Ambrosia.",
+      "guide": [
+        "Look in: Port Gellhorn, Ambrosia.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-piebald-whitetail-buck",
+      "name": "Piebald Whitetail Buck",
+      "group": "Mammals",
+      "overview": "Found around: Grassrivers, Leonida Keys. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Grassrivers, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-leonida-black-panther",
+      "name": "Leonida Black Panther",
+      "group": "Mammals",
+      "overview": "Found around: Grassrivers.",
+      "guide": [
+        "Look in: Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-chimpanzee",
+      "name": "Chimpanzee",
+      "group": "Mammals",
+      "overview": "Found around: Vice City.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-gloriana-opossum",
+      "name": "Gloriana Opossum",
+      "group": "Mammals",
+      "overview": "Found around: Leonida Keys, Vice City, Ambrosia.",
+      "guide": [
+        "Look in: Leonida Keys, Vice City, Ambrosia.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-northern-silver-coyote",
+      "name": "Northern Silver Coyote",
+      "group": "Mammals",
+      "overview": "Found around: Grassrivers, Vice City.",
+      "guide": [
+        "Look in: Grassrivers, Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-white-headed-capuchin",
+      "name": "White-Headed Capuchin",
+      "group": "Mammals",
+      "overview": "Found around: Vice City.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-brown-rat",
+      "name": "Brown Rat",
+      "group": "Mammals",
+      "overview": "Found around: Vice City.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-holstein-cattle",
+      "name": "Holstein Cattle",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn, Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Port Gellhorn, Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-gulf-coast-sheep",
+      "name": "Gulf Coast Sheep",
+      "group": "Mammals",
+      "overview": "Found around: Vice City, Port Gellhorn.",
+      "guide": [
+        "Look in: Vice City, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-quarter-horse",
+      "name": "American Quarter Horse",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn, Leonard County, Ambrosia.",
+      "guide": [
+        "Look in: Port Gellhorn, Leonard County, Ambrosia.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-blotched-tabby",
+      "name": "Blotched Tabby",
+      "group": "Mammals",
+      "overview": "Found around: Leonida towns.",
+      "guide": [
+        "Look in: Leonida towns.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-ragdoll",
+      "name": "Ragdoll",
+      "group": "Mammals",
+      "overview": "Found around: Leonida towns.",
+      "guide": [
+        "Look in: Leonida towns.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-red-tabby",
+      "name": "Red Tabby",
+      "group": "Mammals",
+      "overview": "Found around: Leonida.",
+      "guide": [
+        "Look in: Leonida.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-belgian-malinois",
+      "name": "Belgian Malinois",
+      "group": "Mammals",
+      "overview": "Found around: Vice City.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-boxer",
+      "name": "Boxer",
+      "group": "Mammals",
+      "overview": "Found around: Vice City.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-catahoula-cur",
+      "name": "Catahoula Cur",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn, Grassrivers, Ambrosia.",
+      "guide": [
+        "Look in: Port Gellhorn, Grassrivers, Ambrosia.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-yorkshire-terrier",
+      "name": "Yorkshire Terrier",
+      "group": "Mammals",
+      "overview": "Found around: Vice City.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-ride-em-chihuahua",
+      "name": "Ride 'em Chihuahua",
+      "group": "Mammals",
+      "overview": "Found around: Leonard County. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Leonard County.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-diva-poodle",
+      "name": "Diva Poodle",
+      "group": "Mammals",
+      "overview": "Found around: Vice City. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-black-fox",
+      "name": "Black Fox",
+      "group": "Mammals",
+      "overview": "Found around: Grassrivers, Port Gellhorn, Leonida Keys.",
+      "guide": [
+        "Look in: Grassrivers, Port Gellhorn, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-australian-shepherd",
+      "name": "Australian Shepherd",
+      "group": "Mammals",
+      "overview": "Found around: Vice City (Dalton Island).",
+      "guide": [
+        "Look in: Vice City (Dalton Island).",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-bombay",
+      "name": "Bombay",
+      "group": "Mammals",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-marsh-rabbit",
+      "name": "Marsh Rabbit",
+      "group": "Mammals",
+      "overview": "Found around: Grassrivers, Leonida Keys.",
+      "guide": [
+        "Look in: Grassrivers, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-alpine-goat",
+      "name": "Alpine Goat",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn, Leonida Keys, Vice City.",
+      "guide": [
+        "Look in: Port Gellhorn, Leonida Keys, Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-big-brown-bat",
+      "name": "Big Brown Bat",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn.",
+      "guide": [
+        "Look in: Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-north-american-river-otter",
+      "name": "North American River Otter",
+      "group": "Mammals",
+      "overview": "Found around: Grassrivers.",
+      "guide": [
+        "Look in: Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-northern-albino-raccoon",
+      "name": "Northern Albino Raccoon",
+      "group": "Mammals",
+      "overview": "Found around: Ambrosia. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Ambrosia.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-unique-black-bear",
+      "name": "Unique Black Bear",
+      "group": "Mammals",
+      "overview": "Found around: Vice City. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-golden-fox",
+      "name": "Golden Fox",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-northern-black-coyote",
+      "name": "Northern Black Coyote",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn, Grassrivers, Leonida Keys.",
+      "guide": [
+        "Look in: Port Gellhorn, Grassrivers, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-house-mouse",
+      "name": "House Mouse",
+      "group": "Mammals",
+      "overview": "Found around: Vice City, Leonida Keys, Ambrosia.",
+      "guide": [
+        "Look in: Vice City, Leonida Keys, Ambrosia.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-alien-frenchie",
+      "name": "Alien Frenchie",
+      "group": "Mammals",
+      "overview": "Found around: Ambrosia. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Ambrosia.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-gertrude",
+      "name": "Gertrude",
+      "group": "Mammals",
+      "overview": "Location not documented yet. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-unique-buck",
+      "name": "Unique Buck",
+      "group": "Mammals",
+      "overview": "Found around: Mount Kalaga National Park. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-unique-coyote",
+      "name": "Unique Coyote",
+      "group": "Mammals",
+      "overview": "Found around: Leonard County. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Leonard County.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-unique-panther",
+      "name": "Unique Panther",
+      "group": "Mammals",
+      "overview": "Found around: Leonida Keys. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-unique-white-fox",
+      "name": "Unique White Fox",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-unique-wild-boar",
+      "name": "Unique Wild Boar",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-leonida-black-bobcat",
+      "name": "Leonida Black Bobcat",
+      "group": "Mammals",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-soot-spotted-cottontail-rabbit",
+      "name": "Soot-Spotted Cottontail Rabbit",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn.",
+      "guide": [
+        "Look in: Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-snowbird-raccoon",
+      "name": "Snowbird Raccoon",
+      "group": "Mammals",
+      "overview": "Location not documented yet. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-star-spangled-raccoon",
+      "name": "Star-Spangled Raccoon",
+      "group": "Mammals",
+      "overview": "Location not documented yet. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-gomez",
+      "name": "Gomez",
+      "group": "Mammals",
+      "overview": "Found around: Mount Kalaga National Park. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-pretty-pig",
+      "name": "Pretty Pig",
+      "group": "Mammals",
+      "overview": "Location not documented yet. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-yorkshire-pig",
+      "name": "American Yorkshire Pig",
+      "group": "Mammals",
+      "overview": "Found around: Leonida Keys, Vice City, Port Gellhorn.",
+      "guide": [
+        "Look in: Leonida Keys, Vice City, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-shorthair",
+      "name": "American Shorthair",
+      "group": "Mammals",
+      "overview": "Found around: Vice City, Port Gellhorn.",
+      "guide": [
+        "Look in: Vice City, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-baby-bonnet-cat",
+      "name": "Baby Bonnet Cat",
+      "group": "Mammals",
+      "overview": "Location not documented yet. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-bullworth-longhair",
+      "name": "Bullworth Longhair",
+      "group": "Mammals",
+      "overview": "Found around: Populated neighborhoods.",
+      "guide": [
+        "Look in: Populated neighborhoods.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-chocolate-longhair",
+      "name": "Chocolate Longhair",
+      "group": "Mammals",
+      "overview": "Found around: Residential streets.",
+      "guide": [
+        "Look in: Residential streets.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-cream-longhair",
+      "name": "Cream Longhair",
+      "group": "Mammals",
+      "overview": "Found around: Leonida towns and cities.",
+      "guide": [
+        "Look in: Leonida towns and cities.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-mackerel-tabby",
+      "name": "Mackerel Tabby",
+      "group": "Mammals",
+      "overview": "Found around: Leonida.",
+      "guide": [
+        "Look in: Leonida.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-patriot-cat",
+      "name": "Patriot Cat",
+      "group": "Mammals",
+      "overview": "Found around: Mount Kalaga National Park (Lummox County). A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Mount Kalaga National Park (Lummox County).",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-persian",
+      "name": "Persian",
+      "group": "Mammals",
+      "overview": "Found around: Towns, wealthier residential areas.",
+      "guide": [
+        "Look in: Towns, wealthier residential areas.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-russian-blue",
+      "name": "Russian Blue",
+      "group": "Mammals",
+      "overview": "Found around: Residential areas.",
+      "guide": [
+        "Look in: Residential areas.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-border-collie",
+      "name": "Border Collie",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn.",
+      "guide": [
+        "Look in: Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-french-bulldog",
+      "name": "French Bulldog",
+      "group": "Mammals",
+      "overview": "Found around: Ambrosia, Leonida Keys, Vice City.",
+      "guide": [
+        "Look in: Ambrosia, Leonida Keys, Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-maltese-dog",
+      "name": "Maltese Dog",
+      "group": "Mammals",
+      "overview": "Found around: Vice City, Leonida Keys.",
+      "guide": [
+        "Look in: Vice City, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-bob-cut-maltese",
+      "name": "Bob-cut Maltese",
+      "group": "Mammals",
+      "overview": "Location not documented yet. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-cartoon-labrador",
+      "name": "Cartoon Labrador",
+      "group": "Mammals",
+      "overview": "Found around: Leonida Keys. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-chihuahua",
+      "name": "Chihuahua",
+      "group": "Mammals",
+      "overview": "Found around: Port Gellhorn, Vice City, Leonard County.",
+      "guide": [
+        "Look in: Port Gellhorn, Vice City, Leonard County.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-standard-poodle",
+      "name": "Standard Poodle",
+      "group": "Mammals",
+      "overview": "Found around: Leonida Keys, Vice City.",
+      "guide": [
+        "Look in: Leonida Keys, Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-festive-poodle",
+      "name": "Festive Poodle",
+      "group": "Mammals",
+      "overview": "Found around: Leonida Keys. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-police-poodle",
+      "name": "Police Poodle",
+      "group": "Mammals",
+      "overview": "Location not documented yet. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-rainbow-poodle",
+      "name": "Rainbow Poodle",
+      "group": "Mammals",
+      "overview": "Location not documented yet. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-leonida-wild-white-tom",
+      "name": "Leonida Wild White Tom",
+      "group": "Birds",
+      "overview": "Found around: Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-bald-eagle",
+      "name": "Bald Eagle",
+      "group": "Birds",
+      "overview": "Found around: Vice City, Grassrivers.",
+      "guide": [
+        "Look in: Vice City, Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-whooping-crane",
+      "name": "Whooping Crane",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers, Mount Kalaga National Park, Vice City, Leonida Keys.",
+      "guide": [
+        "Look in: Grassrivers, Mount Kalaga National Park, Vice City, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-caspian-tern",
+      "name": "Caspian Tern",
+      "group": "Birds",
+      "overview": "Found around: Leonida Keys, Port Gellhorn.",
+      "guide": [
+        "Look in: Leonida Keys, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-great-blue-heron",
+      "name": "Great Blue Heron",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers, Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Grassrivers, Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-great-egret",
+      "name": "Great Egret",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers.",
+      "guide": [
+        "Look in: Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-black-vulture",
+      "name": "Black Vulture",
+      "group": "Birds",
+      "overview": "Found around: Port Gellhorn, Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Port Gellhorn, Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-mottled-duck",
+      "name": "Mottled Duck",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers, Leonida Keys.",
+      "guide": [
+        "Look in: Grassrivers, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-crow",
+      "name": "American Crow",
+      "group": "Birds",
+      "overview": "Found around: Vice City, Ambrosia.",
+      "guide": [
+        "Look in: Vice City, Ambrosia.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-white-pelican",
+      "name": "American White Pelican",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers, Vice City.",
+      "guide": [
+        "Look in: Grassrivers, Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-eastern-brown-pelican",
+      "name": "Eastern Brown Pelican",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers, Port Gellhorn, Leonard County.",
+      "guide": [
+        "Look in: Grassrivers, Port Gellhorn, Leonard County.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-herring-gull",
+      "name": "Herring Gull",
+      "group": "Birds",
+      "overview": "Found around: Vice City, Leonida Keys.",
+      "guide": [
+        "Look in: Vice City, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-laughing-gull",
+      "name": "Laughing Gull",
+      "group": "Birds",
+      "overview": "Found around: Leonida Keys, Vice City.",
+      "guide": [
+        "Look in: Leonida Keys, Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-leghorn-chicken",
+      "name": "Leghorn Chicken",
+      "group": "Birds",
+      "overview": "Found around: Port Gellhorn, Grassrivers, Leonida Keys.",
+      "guide": [
+        "Look in: Port Gellhorn, Grassrivers, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-rock-pigeon",
+      "name": "Rock Pigeon",
+      "group": "Birds",
+      "overview": "Found around: Vice City, Leonida Keys.",
+      "guide": [
+        "Look in: Vice City, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-tricolored-heron",
+      "name": "Tricolored Heron",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers.",
+      "guide": [
+        "Look in: Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-wood-stork",
+      "name": "Wood Stork",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers, Leonida Keys.",
+      "guide": [
+        "Look in: Grassrivers, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-leonida-wild-turkey",
+      "name": "Leonida Wild Turkey",
+      "group": "Birds",
+      "overview": "Found around: Port Gellhorn, Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Port Gellhorn, Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-turkey-vulture",
+      "name": "Turkey Vulture",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers, Port Gellhorn.",
+      "guide": [
+        "Look in: Grassrivers, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-roseate-spoonbill",
+      "name": "Roseate Spoonbill",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers.",
+      "guide": [
+        "Look in: Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-western-osprey",
+      "name": "Western Osprey",
+      "group": "Birds",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-purple-gallinule",
+      "name": "Purple Gallinule",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers, Vice City, Leonida Keys.",
+      "guide": [
+        "Look in: Grassrivers, Vice City, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-trumpeter-swan",
+      "name": "Trumpeter Swan",
+      "group": "Birds",
+      "overview": "Found around: Port Gellhorn, Leonard County, Vice City.",
+      "guide": [
+        "Look in: Port Gellhorn, Leonard County, Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-common-loon",
+      "name": "Common Loon",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers, Leonida Keys.",
+      "guide": [
+        "Look in: Grassrivers, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-white-ibis",
+      "name": "American White Ibis",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers, Vice City, Port Gellhorn.",
+      "guide": [
+        "Look in: Grassrivers, Vice City, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-cubalaya-chicken",
+      "name": "Cubalaya Chicken",
+      "group": "Birds",
+      "overview": "Found around: Vice City, Leonida Keys.",
+      "guide": [
+        "Look in: Vice City, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-double-crested-cormorant",
+      "name": "Double-Crested Cormorant",
+      "group": "Birds",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-house-sparrow",
+      "name": "House Sparrow",
+      "group": "Birds",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-monk-parakeet",
+      "name": "Monk Parakeet",
+      "group": "Birds",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-sanderling",
+      "name": "Sanderling",
+      "group": "Birds",
+      "overview": "Found around: Port Gellhorn, Leonida Keys.",
+      "guide": [
+        "Look in: Port Gellhorn, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-spotted-sandpiper",
+      "name": "Spotted Sandpiper",
+      "group": "Birds",
+      "overview": "Found around: Leonida Keys, Grassrivers.",
+      "guide": [
+        "Look in: Leonida Keys, Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-glossy-ibis",
+      "name": "Glossy Ibis",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers, Leonida Keys, Vice City.",
+      "guide": [
+        "Look in: Grassrivers, Leonida Keys, Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-red-cockaded-woodpecker",
+      "name": "Red-Cockaded Woodpecker",
+      "group": "Birds",
+      "overview": "Found around: Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-golden-eagle",
+      "name": "Golden Eagle",
+      "group": "Birds",
+      "overview": "Found around: Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-barn-owl",
+      "name": "American Barn Owl",
+      "group": "Birds",
+      "overview": "Found around: Mount Kalaga National Park, Port Gellhorn.",
+      "guide": [
+        "Look in: Mount Kalaga National Park, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-red-bellied-woodpecker",
+      "name": "Red-Bellied Woodpecker",
+      "group": "Birds",
+      "overview": "Found around: Port Gellhorn, Ambrosia.",
+      "guide": [
+        "Look in: Port Gellhorn, Ambrosia.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-robin",
+      "name": "American Robin",
+      "group": "Birds",
+      "overview": "Found around: Mount Kalaga National Park, Vice City, Port Gellhorn.",
+      "guide": [
+        "Look in: Mount Kalaga National Park, Vice City, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-flamingo",
+      "name": "American Flamingo",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers.",
+      "guide": [
+        "Look in: Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-crested-caracara",
+      "name": "Crested Caracara",
+      "group": "Birds",
+      "overview": "Found around: Port Gellhorn.",
+      "guide": [
+        "Look in: Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-anhinga",
+      "name": "American Anhinga",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers.",
+      "guide": [
+        "Look in: Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-dodo",
+      "name": "Dodo",
+      "group": "Birds",
+      "overview": "Found around: Port Gellhorn. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-indian-peacock",
+      "name": "Indian Peacock",
+      "group": "Birds",
+      "overview": "Found around: Vice City.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-magnificent-frigatebird",
+      "name": "Magnificent Frigatebird",
+      "group": "Birds",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-eastern-great-horned-owl",
+      "name": "Eastern Great Horned Owl",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers, Port Gellhorn.",
+      "guide": [
+        "Look in: Grassrivers, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-peregrine-falcon",
+      "name": "Peregrine Falcon",
+      "group": "Birds",
+      "overview": "Found around: Vice City.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-red-tailed-hawk",
+      "name": "Red-Tailed Hawk",
+      "group": "Birds",
+      "overview": "Found around: Vice City, Leonida Keys.",
+      "guide": [
+        "Look in: Vice City, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-red-shouldered-hawk",
+      "name": "Red-Shouldered Hawk",
+      "group": "Birds",
+      "overview": "Found around: Leonida Keys, Vice City.",
+      "guide": [
+        "Look in: Leonida Keys, Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-northern-gannet",
+      "name": "Northern Gannet",
+      "group": "Birds",
+      "overview": "Found around: Leonida Keys, Port Gellhorn, Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Leonida Keys, Port Gellhorn, Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-scarlet-macaw",
+      "name": "Scarlet Macaw",
+      "group": "Birds",
+      "overview": "Found around: Vice City.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-canada-goose",
+      "name": "Canada Goose",
+      "group": "Birds",
+      "overview": "Found around: Leonida Keys, Port Gellhorn.",
+      "guide": [
+        "Look in: Leonida Keys, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-killdeer",
+      "name": "Killdeer",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers, Leonida Keys.",
+      "guide": [
+        "Look in: Grassrivers, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-northern-cardinal",
+      "name": "Northern Cardinal",
+      "group": "Birds",
+      "overview": "Found around: Leonida Keys, Port Gellhorn, Grassrivers.",
+      "guide": [
+        "Look in: Leonida Keys, Port Gellhorn, Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-spot-breasted-oriole",
+      "name": "Spot-Breasted Oriole",
+      "group": "Birds",
+      "overview": "Found around: Vice City.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-blue-jay",
+      "name": "Blue Jay",
+      "group": "Birds",
+      "overview": "Found around: Leonida Keys, Port Gellhorn.",
+      "guide": [
+        "Look in: Leonida Keys, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-scrub-jay",
+      "name": "Scrub Jay",
+      "group": "Birds",
+      "overview": "Found around: Mount Kalaga National Park, Port Gellhorn.",
+      "guide": [
+        "Look in: Mount Kalaga National Park, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-red-crowned-parrot",
+      "name": "Red-Crowned Parrot",
+      "group": "Birds",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-northern-mockingbird",
+      "name": "Northern Mockingbird",
+      "group": "Birds",
+      "overview": "Found around: Ambrosia, Grassrivers.",
+      "guide": [
+        "Look in: Ambrosia, Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-goldfinch",
+      "name": "American Goldfinch",
+      "group": "Birds",
+      "overview": "Found around: Mount Kalaga National Park, Port Gellhorn.",
+      "guide": [
+        "Look in: Mount Kalaga National Park, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-house-finch",
+      "name": "House Finch",
+      "group": "Birds",
+      "overview": "Found around: Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-mosaic-mottled-duck",
+      "name": "Mosaic Mottled Duck",
+      "group": "Birds",
+      "overview": "Found around: Grassrivers, Port Gellhorn.",
+      "guide": [
+        "Look in: Grassrivers, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-mutated-mottled-duck",
+      "name": "Mutated Mottled Duck",
+      "group": "Birds",
+      "overview": "Found around: Leonard County, Grassrivers, Vice City. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Leonard County, Grassrivers, Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-mutated-american-herring-gull",
+      "name": "Mutated American Herring Gull",
+      "group": "Birds",
+      "overview": "Found around: Vice City. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-mutated-eastern-brown-pelican",
+      "name": "Mutated Eastern Brown Pelican",
+      "group": "Birds",
+      "overview": "Found around: Vice City. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-pekin-duck",
+      "name": "American Pekin Duck",
+      "group": "Birds",
+      "overview": "Found around: Port Gellhorn, Leonida Keys.",
+      "guide": [
+        "Look in: Port Gellhorn, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-black-capped-chickadee",
+      "name": "Black-Capped Chickadee",
+      "group": "Birds",
+      "overview": "Found around: Port Gellhorn, Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Port Gellhorn, Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-blue-and-yellow-macaw",
+      "name": "Blue-and-Yellow Macaw",
+      "group": "Birds",
+      "overview": "Found around: Vice City.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-new-world-oriole",
+      "name": "New World Oriole",
+      "group": "Birds",
+      "overview": "Found around: Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-orchard-oriole",
+      "name": "Orchard Oriole",
+      "group": "Birds",
+      "overview": "Found around: Mount Kalaga National Park, Port Gellhorn.",
+      "guide": [
+        "Look in: Mount Kalaga National Park, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-yellow-crested-cockatoo",
+      "name": "Yellow-Crested Cockatoo",
+      "group": "Birds",
+      "overview": "Found around: Vice City.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-alligator",
+      "name": "American Alligator",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Grassrivers.",
+      "guide": [
+        "Look in: Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-rattlesnake",
+      "name": "Rattlesnake",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Grassrivers, Port Gellhorn.",
+      "guide": [
+        "Look in: Grassrivers, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-nile-monitor",
+      "name": "Nile Monitor",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Port Gellhorn, Grassrivers.",
+      "guide": [
+        "Look in: Port Gellhorn, Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-adult-green-iguana",
+      "name": "Adult Green Iguana",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Vice City, Leonida Keys.",
+      "guide": [
+        "Look in: Vice City, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-albino-american-alligator",
+      "name": "Albino American Alligator",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Vice City. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-crocodile",
+      "name": "American Crocodile",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Vice City, Grassrivers, Leonida Keys.",
+      "guide": [
+        "Look in: Vice City, Grassrivers, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-leonida-cottonmouth",
+      "name": "Leonida Cottonmouth",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Grassrivers.",
+      "guide": [
+        "Look in: Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-snapping-turtle",
+      "name": "Snapping Turtle",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Grassrivers, Leonida Keys.",
+      "guide": [
+        "Look in: Grassrivers, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-spectacled-caiman",
+      "name": "Spectacled Caiman",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Grassrivers, Vice City.",
+      "guide": [
+        "Look in: Grassrivers, Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-blue-axanthic-iguana",
+      "name": "Blue Axanthic Iguana",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-super-red-iguana",
+      "name": "Super Red Iguana",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Vice City.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-green-sea-turtle",
+      "name": "Green Sea Turtle",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-box-turtle",
+      "name": "Box Turtle",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Leonida Keys, Mount Kalaga National Park, Port Gellhorn.",
+      "guide": [
+        "Look in: Leonida Keys, Mount Kalaga National Park, Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-leonida-kingsnake",
+      "name": "Leonida Kingsnake",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Port Gellhorn, Leonida Keys.",
+      "guide": [
+        "Look in: Port Gellhorn, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-softshell-turtle",
+      "name": "Softshell Turtle",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Vice City, Grassrivers.",
+      "guide": [
+        "Look in: Vice City, Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-albino-spectacled-caiman",
+      "name": "Albino Spectacled Caiman",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Grassrivers, Vice City. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Grassrivers, Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-burmese-python",
+      "name": "Burmese Python",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Mount Kalaga National Park, Grassrivers.",
+      "guide": [
+        "Look in: Mount Kalaga National Park, Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-corn-snake",
+      "name": "Corn Snake",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Port Gellhorn, Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Port Gellhorn, Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-eastern-coral-snake",
+      "name": "Eastern Coral Snake",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Mount Kalaga National Park, Leonida Keys.",
+      "guide": [
+        "Look in: Mount Kalaga National Park, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-unique-crocodile",
+      "name": "Unique Crocodile",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Grassrivers. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-golf-course-crocodile",
+      "name": "Golf Course Crocodile",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Vice City. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-unique-swamp-alligator",
+      "name": "Unique Swamp Alligator",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Port Gellhorn. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Port Gellhorn.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-mutated-american-crocodile",
+      "name": "Mutated American Crocodile",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Grassrivers, Vice City, Leonida Keys. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Grassrivers, Vice City, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-gopher-tortoise",
+      "name": "Gopher Tortoise",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Leonida Keys, Leonard County, Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Leonida Keys, Leonard County, Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-gulf-coast-box-turtle",
+      "name": "Gulf Coast Box Turtle",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-cane-toad",
+      "name": "Cane Toad",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Port Gellhorn, Grassrivers.",
+      "guide": [
+        "Look in: Port Gellhorn, Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-bullfrog",
+      "name": "American Bullfrog",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-green-tree-frog",
+      "name": "Green Tree Frog",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Grassrivers, Leonida Keys, Leonard County.",
+      "guide": [
+        "Look in: Grassrivers, Leonida Keys, Leonard County.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-southern-leopard-frog",
+      "name": "Southern Leopard Frog",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Port Gellhorn, Grassrivers.",
+      "guide": [
+        "Look in: Port Gellhorn, Grassrivers.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-southern-toad",
+      "name": "Southern Toad",
+      "group": "Reptiles & Amphibians",
+      "overview": "Found around: Vice City, Grassrivers, Leonard County.",
+      "guide": [
+        "Look in: Vice City, Grassrivers, Leonard County.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-orca",
+      "name": "Orca",
+      "group": "Aquatic",
+      "overview": "Found around: Vice City.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-bottlenose-dolphin",
+      "name": "Bottlenose Dolphin",
+      "group": "Aquatic",
+      "overview": "Found around: Vice City.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-manatee",
+      "name": "Manatee",
+      "group": "Aquatic",
+      "overview": "Found around: Vice City.",
+      "guide": [
+        "Look in: Vice City.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-manta-ray",
+      "name": "Manta Ray",
+      "group": "Aquatic",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-atlantic-goliath-grouper",
+      "name": "Atlantic Goliath Grouper",
+      "group": "Aquatic",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-blacktip-shark",
+      "name": "Blacktip Shark",
+      "group": "Aquatic",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-moon-jellyfish",
+      "name": "Moon Jellyfish",
+      "group": "Aquatic",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-spotted-eagle-ray",
+      "name": "Spotted Eagle Ray",
+      "group": "Aquatic",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-tiger-shark",
+      "name": "Tiger Shark",
+      "group": "Aquatic",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-blue-land-crab",
+      "name": "Blue Land Crab",
+      "group": "Aquatic",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-karkinos",
+      "name": "Karkinos",
+      "group": "Aquatic",
+      "overview": "Found around: Grassrivers, Leonida Keys. A rare or one-off animal, so it may only appear in one spot.",
+      "guide": [
+        "Look in: Grassrivers, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-bull-shark",
+      "name": "Bull Shark",
+      "group": "Aquatic",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-great-hammerhead-shark",
+      "name": "Great Hammerhead Shark",
+      "group": "Aquatic",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-nurse-shark",
+      "name": "Nurse Shark",
+      "group": "Aquatic",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-humpback-whale",
+      "name": "Humpback Whale",
+      "group": "Aquatic",
+      "overview": "Found around: Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-sperm-whale",
+      "name": "Sperm Whale",
+      "group": "Aquatic",
+      "overview": "Found around: Mount Kalaga National Park.",
+      "guide": [
+        "Look in: Mount Kalaga National Park.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-short-beaked-common-dolphin",
+      "name": "Short-Beaked Common Dolphin",
+      "group": "Aquatic",
+      "overview": "Found around: Leonida nearshore waters.",
+      "guide": [
+        "Look in: Leonida nearshore waters.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-atlantic-stingray",
+      "name": "Atlantic Stingray",
+      "group": "Aquatic",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-portuguese-man-o-war",
+      "name": "Portuguese Man O' War",
+      "group": "Aquatic",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-leonida-stone-crab",
+      "name": "Leonida Stone Crab",
+      "group": "Aquatic",
+      "overview": "Found around: Port Gellhorn, Leonida Keys.",
+      "guide": [
+        "Look in: Port Gellhorn, Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-atlantic-sailfish",
+      "name": "Atlantic Sailfish",
+      "group": "Aquatic",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-north-atlantic-swordfish",
+      "name": "North Atlantic Swordfish",
+      "group": "Aquatic",
+      "overview": "Found around: Open ocean around Leonida.",
+      "guide": [
+        "Look in: Open ocean around Leonida.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-atlantic-bluefin-tuna",
+      "name": "Atlantic Bluefin Tuna",
+      "group": "Aquatic",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-koi",
+      "name": "Koi",
+      "group": "Aquatic",
+      "overview": "Found around: Port Gellhorn (Catalan Key).",
+      "guide": [
+        "Look in: Port Gellhorn (Catalan Key).",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-yellowtail-damselfish",
+      "name": "Yellowtail Damselfish",
+      "group": "Aquatic",
+      "overview": "Found around: Leonida Keys.",
+      "guide": [
+        "Look in: Leonida Keys.",
+        "Get close, or spot it from a distance with binoculars.",
+        "Aim at it (L2/LT) and hold the study button (R1/RB) until the meter fills.",
+        "It's added to the logbook under Progress. No hunting needed."
+      ],
+      "map": null,
+      "sources": [
+        "https://game-checklists.com/gta6/animals-checklist/"
+      ]
+    },
+    {
+      "id": "animal-american-eel",
+      "name": "American Eel",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-atlantic-spadefish",
+      "name": "Atlantic Spadefish",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-atlantic-spanish-mackerel",
+      "name": "Atlantic Spanish Mackerel",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-atlantic-tarpon",
+      "name": "Atlantic Tarpon",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-atlantic-thread-herring",
+      "name": "Atlantic Thread Herring",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-black-drum",
+      "name": "Black Drum",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-black-grouper",
+      "name": "Black Grouper",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-bluegill",
+      "name": "Bluegill",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-bluestriped-grunt",
+      "name": "Bluestriped Grunt",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-candy-fish",
+      "name": "Candy Fish",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-channel-catfish",
+      "name": "Channel Catfish",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-cobia",
+      "name": "Cobia",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-common-snook",
+      "name": "Common Snook",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-great-barracuda",
+      "name": "Great Barracuda",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-greater-amberjack",
+      "name": "Greater Amberjack",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-green-moray-eel",
+      "name": "Green Moray Eel",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-hogfish",
+      "name": "Hogfish",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-lake-chubsucker",
+      "name": "Lake Chubsucker",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-largemouth-bass",
+      "name": "Largemouth Bass",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-leonida-gar",
+      "name": "Leonida Gar",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-littlehead-porgy",
+      "name": "Littlehead Porgy",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-mahi-mahi",
+      "name": "Mahi-Mahi",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-northern-red-snapper",
+      "name": "Northern Red Snapper",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-permit",
+      "name": "Permit",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-red-lionfish",
+      "name": "Red Lionfish",
+      "group": "Fish",
+      "overview": "Found around: Leonida Keys reefs; Gulf of Leonida west of Mariana County.",
+      "guide": [
+        "Look in: Leonida Keys reefs; Gulf of Leonida west of Mariana County.",
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-redbreast-sunfish",
+      "name": "Redbreast Sunfish",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-redfin-pickerel",
+      "name": "Redfin Pickerel",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-rock-sea-bass",
+      "name": "Rock Sea Bass",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-salt-fish",
+      "name": "Salt Fish",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-spotted-moray-eel",
+      "name": "Spotted Moray Eel",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-stoplight-parrotfish",
+      "name": "Stoplight Parrotfish",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-striped-bass",
+      "name": "Striped Bass",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-tiger-grouper",
+      "name": "Tiger Grouper",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-yellowfin-tuna",
+      "name": "Yellowfin Tuna",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    },
+    {
+      "id": "animal-yellowtail-snapper",
+      "name": "Yellowtail Snapper",
+      "group": "Fish",
+      "overview": "Location not documented yet.",
+      "guide": [
+        "Catch it with a fishing rod. Fish appear in the logbook once caught."
+      ],
+      "map": null,
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/wildlife"
+      ]
+    }
+  ]
+}
