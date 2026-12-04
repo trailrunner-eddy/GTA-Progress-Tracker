@@ -26,17 +26,11 @@ python3 -m http.server 8000
 2. On GitHub: **Settings → Pages → Build and deployment → Deploy from a branch**, pick `main` and `/ (root)`, then Save.
 3. After a minute the site is at `https://trailrunner-eddy.github.io/GTA-Progress-Tracker/`.
 
-## Adding the game map
+## The map
 
-The repository does **not** include Rockstar's map art. To use the in-game map:
+`assets/map.jpg` is the GTA VI in-game map of Leonida, from [GTADB.ORG](https://gtadb.org) (CC BY 4.0), artwork by Rockstar Games. It was cropped to the map area and the place-name labels and markers were removed (you may see faint smudges where they were). The site shows this credit on the map and in the footer.
 
-1. Save a map image you're allowed to use (for example your own stitched screenshots) as `assets/map.jpg`.
-2. Open `data/config.json` and set `map.width` and `map.height` to the image's size in pixels.
-3. Reload. Until `assets/map.jpg` exists the site shows a simple placeholder.
-
-Pin coordinates are **pixels on that image**, with `0,0` at the top-left. If you swap to an image of a different size, existing pins need rescaling.
-
-> If you commit a map image to a public repo, make sure you have the right to share it.
+To swap in a different image, replace `assets/map.jpg` and set `map.width` / `map.height` in `data/config.json` to its pixel size. Pin coordinates are **pixels on that image** (`0,0` = top-left), so pins need rescaling if the size changes. If the image is missing, the site falls back to a simple placeholder.
 
 ## Editing the data
 
@@ -99,6 +93,6 @@ css/style.css         styling
 js/progress.js        localStorage, players, share codes, import/export
 js/app.js             rendering, filters, map, missables, friends
 data/*.json           all content
-assets/               map image (yours) + placeholder
+assets/               map image + placeholder
 vendor/leaflet/       Leaflet 1.9.4 (BSD-2-Clause)
 ```

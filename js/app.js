@@ -285,6 +285,7 @@
           <label class="row"><input type="checkbox" id="hideDone" ${ui.hideDone ? 'checked' : ''}> Hide completed</label>
           <p class="muted small">Pins come from the data files (shared with everyone) or from pins you place yourself (saved on this device and in your export). No coordinates ship with the data yet (we don't guess locations), so add pins as you find things and share them.</p>
           <div id="pinCount" class="muted small"></div>
+          ${mapState.custom && config.map.attribution ? `<p class="muted small">${esc(config.map.attribution)}</p>` : ''}
         </aside>
         <div id="map"></div>
       </section>`;
@@ -295,7 +296,9 @@
 
     const { w, h } = mapState.size;
     const bounds = [[0, 0], [h, w]];
-    const map = L.map('map', { crs: L.CRS.Simple, minZoom: -4, maxZoom: 3, zoomSnap: 0.25, attributionControl: false });
+    const map = L.map('map', { crs: L.CRS.Simple, minZoom: -4, maxZoom: 3, zoomSnap: 0.25, attributionControl: true });
+    map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
+    if (mapState.custom && config.map.attribution) map.attributionControl.addAttribution(esc(config.map.attribution));
     L.imageOverlay(mapState.image, bounds).addTo(map);
     map.fitBounds(bounds);
     map.setMaxBounds(L.latLngBounds(bounds).pad(0.2));
