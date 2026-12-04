@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GTA VI Completion Hub</title>
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">VI</span>
+      <div>
+        <h1>Completion Hub</h1>
+        <p class="tagline">Open-world checklist for Leonida. No main-story spoilers.</p>
+      </div>
+    </div>
+    <div class="player">
+      <label for="profileSelect">Player</label>
+      <select id="profileSelect"></select>
+      <button id="newProfileBtn" title="Add a player on this device">+ Player</button>
+    </div>
+  </header>
+
+  <nav id="tabs" class="tabs" aria-label="Sections"></nav>
+
+  <main id="view"></main>
+
+  <footer class="foot">
+    Fan-made, not affiliated with Rockstar Games. Data comes from community guides (see sources on each entry) and may be incomplete.
+    Guide text is written for this site. Progress is stored in your browser only.
+    <a href="https://github.com/trailrunner-eddy/GTA-Progress-Tracker">Contribute on GitHub</a>
+  </footer>
+
+  <dialog id="dialog"><form method="dialog" id="dialogBody"></form></dialog>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

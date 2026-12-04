@@ -1,0 +1,829 @@
+{
+  "category": "collectible-cards",
+  "title": "Collectible Cards",
+  "icon": "🃏",
+  "description": "480 cards across 18 sets (available after Gone Fishing). Any 3 full sets unlock Don't Touch My Deck; 15 of 18 sets are needed for 100%. Only example cards are listed; add more as you find them.",
+  "items": [
+    {
+      "id": "set-vice-city-flamingos",
+      "name": "Vice City Flamingos (full set)",
+      "type": "set",
+      "set": "Vice City Flamingos",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-bill-norton",
+      "name": "Bill Norton",
+      "set": "Vice City Flamingos",
+      "area": "Hamlet",
+      "overview": "A Vice City Flamingos card somewhere in Hamlet.",
+      "guide": [
+        "Search shops, porches and desks around Hamlet. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-ulysses-whitlock-gold",
+      "name": "Ulysses Whitlock (Gold)",
+      "set": "Vice City Flamingos",
+      "area": "Ambrosia",
+      "overview": "A Vice City Flamingos card somewhere in Ambrosia.",
+      "guide": [
+        "Search shops, porches and desks around Ambrosia. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "set-vice-city-narcos",
+      "name": "Vice City Narcos (full set)",
+      "type": "set",
+      "set": "Vice City Narcos",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-carl-kasey",
+      "name": "Carl Kasey",
+      "set": "Vice City Narcos",
+      "area": "Key Lento",
+      "overview": "A Vice City Narcos card somewhere in Key Lento.",
+      "guide": [
+        "Search shops, porches and desks around Key Lento. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-bryson-powers",
+      "name": "Bryson Powers",
+      "set": "Vice City Narcos",
+      "area": "Port Gellhorn",
+      "overview": "A Vice City Narcos card somewhere in Port Gellhorn.",
+      "guide": [
+        "Starlet Motel, Port Gellhorn: on a washing machine in the laundry room. Missable, grab it before Checking Out."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets",
+        "https://gameriv.com/gta-6-all-points-of-no-return/"
+      ],
+      "missable": {
+        "chapter": 2,
+        "before": "Checking Out"
+      }
+    },
+    {
+      "id": "set-vice-city-manatees",
+      "name": "Vice City Manatees (full set)",
+      "type": "set",
+      "set": "Vice City Manatees",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-georgie-macklerath",
+      "name": "Georgie Macklerath",
+      "set": "Vice City Manatees",
+      "area": "Key Lento",
+      "overview": "A Vice City Manatees card somewhere in Key Lento.",
+      "guide": [
+        "Search shops, porches and desks around Key Lento. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-gouwan-marcus",
+      "name": "Gouwan Marcus",
+      "set": "Vice City Manatees",
+      "area": "Port Gellhorn",
+      "overview": "A Vice City Manatees card somewhere in Port Gellhorn.",
+      "guide": [
+        "Search shops, porches and desks around Port Gellhorn. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "set-vice-city-club-de-f-tbol",
+      "name": "Vice City Club De Fútbol (full set)",
+      "type": "set",
+      "set": "Vice City Club De Fútbol",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-lupin-de-juarez",
+      "name": "Lupin de Juarez",
+      "set": "Vice City Club De Fútbol",
+      "area": "Key Lento",
+      "overview": "A Vice City Club De Fútbol card somewhere in Key Lento.",
+      "guide": [
+        "Search shops, porches and desks around Key Lento. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-emma-croydon",
+      "name": "Emma Croydon",
+      "set": "Vice City Club De Fútbol",
+      "area": "Vice Beach",
+      "overview": "A Vice City Club De Fútbol card somewhere in Vice Beach.",
+      "guide": [
+        "Search shops, porches and desks around Vice Beach. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "set-liberty-city-swingers",
+      "name": "Liberty City Swingers (full set)",
+      "type": "set",
+      "set": "Liberty City Swingers",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-seo-jun-kim",
+      "name": "Seo-Jun Kim",
+      "set": "Liberty City Swingers",
+      "area": "Capri",
+      "overview": "A Liberty City Swingers card somewhere in Capri.",
+      "guide": [
+        "Search shops, porches and desks around Capri. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-garth-buxton",
+      "name": "Garth Buxton",
+      "set": "Liberty City Swingers",
+      "area": "Key Lento",
+      "overview": "A Liberty City Swingers card somewhere in Key Lento.",
+      "guide": [
+        "Search shops, porches and desks around Key Lento. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "set-liberty-city-penetrators",
+      "name": "Liberty City Penetrators (full set)",
+      "type": "set",
+      "set": "Liberty City Penetrators",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-remy-herbert",
+      "name": "Remy Herbert",
+      "set": "Liberty City Penetrators",
+      "area": "Key Lento",
+      "overview": "A Liberty City Penetrators card somewhere in Key Lento.",
+      "guide": [
+        "Search shops, porches and desks around Key Lento. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-lev-volkov",
+      "name": "Lev Volkov",
+      "set": "Liberty City Penetrators",
+      "area": "Capri",
+      "overview": "A Liberty City Penetrators card somewhere in Capri.",
+      "guide": [
+        "Search shops, porches and desks around Capri. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "set-liberty-city-wrath",
+      "name": "Liberty City Wrath (full set)",
+      "type": "set",
+      "set": "Liberty City Wrath",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-dartanyon-pearson",
+      "name": "Dartanyon Pearson",
+      "set": "Liberty City Wrath",
+      "area": "Key Lento",
+      "overview": "A Liberty City Wrath card somewhere in Key Lento.",
+      "guide": [
+        "Search shops, porches and desks around Key Lento. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-armando-ibarra-jr",
+      "name": "Armando Ibarra Jr.",
+      "set": "Liberty City Wrath",
+      "area": "Gloriana Key",
+      "overview": "A Liberty City Wrath card somewhere in Gloriana Key.",
+      "guide": [
+        "Search shops, porches and desks around Gloriana Key. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "set-los-santos-corkers",
+      "name": "Los Santos Corkers (full set)",
+      "type": "set",
+      "set": "Los Santos Corkers",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-victor-maravilla",
+      "name": "Victor Maravilla",
+      "set": "Los Santos Corkers",
+      "area": "Port Gellhorn",
+      "overview": "A Los Santos Corkers card somewhere in Port Gellhorn.",
+      "guide": [
+        "Starlet Motel, Port Gellhorn: stuck on the kitchen fridge. Missable, grab it before Checking Out."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets",
+        "https://gameriv.com/gta-6-all-points-of-no-return/"
+      ],
+      "missable": {
+        "chapter": 2,
+        "before": "Checking Out"
+      }
+    },
+    {
+      "id": "card-miguel-ayala",
+      "name": "Miguel Ayala",
+      "set": "Los Santos Corkers",
+      "area": "Key Lento",
+      "overview": "A Los Santos Corkers card somewhere in Key Lento.",
+      "guide": [
+        "Search shops, porches and desks around Key Lento. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "set-los-santos-panic",
+      "name": "Los Santos Panic (full set)",
+      "type": "set",
+      "set": "Los Santos Panic",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-marquise-bernard",
+      "name": "Marquise Bernard",
+      "set": "Los Santos Panic",
+      "area": "Key Lento",
+      "overview": "A Los Santos Panic card somewhere in Key Lento.",
+      "guide": [
+        "Sitting on a barrel next to Kenton's Shop, on the waterfront porch in Key Lento."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets",
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "card-carl-camp",
+      "name": "Carl Camp",
+      "set": "Los Santos Panic",
+      "area": "Key Lento",
+      "overview": "A Los Santos Panic card somewhere in Key Lento.",
+      "guide": [
+        "Search shops, porches and desks around Key Lento. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "set-los-santos-pounders",
+      "name": "Los Santos Pounders (full set)",
+      "type": "set",
+      "set": "Los Santos Pounders",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-laki-maivia",
+      "name": "Laki Maivia",
+      "set": "Los Santos Pounders",
+      "area": "Leonida",
+      "overview": "A Los Santos Pounders card somewhere in Leonida.",
+      "guide": [
+        "Search shops, porches and desks around Leonida. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-tyson-brooks",
+      "name": "Tyson Brooks",
+      "set": "Los Santos Pounders",
+      "area": "Key Lento",
+      "overview": "A Los Santos Pounders card somewhere in Key Lento.",
+      "guide": [
+        "Search shops, porches and desks around Key Lento. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "set-backyard-wrestling",
+      "name": "Backyard Wrestling (full set)",
+      "type": "set",
+      "set": "Backyard Wrestling",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-j-d-wild",
+      "name": "J.D. Wild",
+      "set": "Backyard Wrestling",
+      "area": "Leonida",
+      "overview": "A Backyard Wrestling card somewhere in Leonida.",
+      "guide": [
+        "Search shops, porches and desks around Leonida. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-chico-bonez",
+      "name": "Chico Bonez",
+      "set": "Backyard Wrestling",
+      "area": "Hamlet",
+      "overview": "A Backyard Wrestling card somewhere in Hamlet.",
+      "guide": [
+        "Search shops, porches and desks around Hamlet. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "set-america-s-next-top-hooker",
+      "name": "America's Next Top Hooker (full set)",
+      "type": "set",
+      "set": "America's Next Top Hooker",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-bambi",
+      "name": "Bambi",
+      "set": "America's Next Top Hooker",
+      "area": "Hamlet",
+      "overview": "A America's Next Top Hooker card somewhere in Hamlet.",
+      "guide": [
+        "Search shops, porches and desks around Hamlet. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-sapphire",
+      "name": "Sapphire",
+      "set": "America's Next Top Hooker",
+      "area": "Ambrosia",
+      "overview": "A America's Next Top Hooker card somewhere in Ambrosia.",
+      "guide": [
+        "Search shops, porches and desks around Ambrosia. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "set-delights-dancers",
+      "name": "Delights Dancers (full set)",
+      "type": "set",
+      "set": "Delights Dancers",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-cleo",
+      "name": "Cleo",
+      "set": "Delights Dancers",
+      "area": "Leonida",
+      "overview": "A Delights Dancers card somewhere in Leonida.",
+      "guide": [
+        "Search shops, porches and desks around Leonida. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-nicole",
+      "name": "Nicole",
+      "set": "Delights Dancers",
+      "area": "Hamlet",
+      "overview": "A Delights Dancers card somewhere in Hamlet.",
+      "guide": [
+        "Search shops, porches and desks around Hamlet. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "set-jack-of-hearts-dancers",
+      "name": "Jack of Hearts Dancers (full set)",
+      "type": "set",
+      "set": "Jack of Hearts Dancers",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-kelly-deep-red",
+      "name": "Kelly (Deep Red)",
+      "set": "Jack of Hearts Dancers",
+      "area": "Port Gellhorn",
+      "overview": "A Jack of Hearts Dancers card somewhere in Port Gellhorn.",
+      "guide": [
+        "Search shops, porches and desks around Port Gellhorn. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-jemila-purple",
+      "name": "Jemila (Purple)",
+      "set": "Jack of Hearts Dancers",
+      "area": "Vice Beach",
+      "overview": "A Jack of Hearts Dancers card somewhere in Vice Beach.",
+      "guide": [
+        "Search shops, porches and desks around Vice Beach. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "set-nine1nine-dancers",
+      "name": "Nine1Nine Dancers (full set)",
+      "type": "set",
+      "set": "Nine1Nine Dancers",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-serena-silver",
+      "name": "Serena (Silver)",
+      "set": "Nine1Nine Dancers",
+      "area": "Leonida",
+      "overview": "A Nine1Nine Dancers card somewhere in Leonida.",
+      "guide": [
+        "Search shops, porches and desks around Leonida. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-clarissa-silver",
+      "name": "Clarissa (Silver)",
+      "set": "Nine1Nine Dancers",
+      "area": "Capri",
+      "overview": "A Nine1Nine Dancers card somewhere in Capri.",
+      "guide": [
+        "Search shops, porches and desks around Capri. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "set-the-legends-of-ratface",
+      "name": "The Legends of Ratface (full set)",
+      "type": "set",
+      "set": "The Legends of Ratface",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-wokester-blue",
+      "name": "Wokester (Blue)",
+      "set": "The Legends of Ratface",
+      "area": "Key Lento",
+      "overview": "A The Legends of Ratface card somewhere in Key Lento.",
+      "guide": [
+        "Search shops, porches and desks around Key Lento. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-ifred",
+      "name": "Ifred",
+      "set": "The Legends of Ratface",
+      "area": "Watson Bay",
+      "overview": "A The Legends of Ratface card somewhere in Watson Bay.",
+      "guide": [
+        "Search shops, porches and desks around Watson Bay. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "set-right-wing-america-s-hero",
+      "name": "Right Wing: America's Hero (full set)",
+      "type": "set",
+      "set": "Right Wing: America's Hero",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-right-wing-vs-left-wing-blue",
+      "name": "Right Wing vs Left Wing (Blue)",
+      "set": "Right Wing: America's Hero",
+      "area": "Watson Bay",
+      "overview": "A Right Wing: America's Hero card somewhere in Watson Bay.",
+      "guide": [
+        "Search shops, porches and desks around Watson Bay. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-president-blunt",
+      "name": "President Blunt",
+      "set": "Right Wing: America's Hero",
+      "area": "Port Gellhorn",
+      "overview": "A Right Wing: America's Hero card somewhere in Port Gellhorn.",
+      "guide": [
+        "Search shops, porches and desks around Port Gellhorn. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "set-ed-comics-universe",
+      "name": "Ed Comics Universe (full set)",
+      "type": "set",
+      "set": "Ed Comics Universe",
+      "overview": "Mark this when every card in the set has been sold at a pawn shop. Sets hold between 18 and 36 cards.",
+      "guide": [
+        "Pick up cards from desks, shelves and porches around Leonida.",
+        "Sell each card at any pawn shop; selling is what registers it toward the set.",
+        "Color variants (Gold, Silver, Deep Red and so on) are tracked separately in-game."
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-the-fornicator",
+      "name": "The Fornicator",
+      "set": "Ed Comics Universe",
+      "area": "Leonida",
+      "overview": "A Ed Comics Universe card somewhere in Leonida.",
+      "guide": [
+        "Search shops, porches and desks around Leonida. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-general-surgeon",
+      "name": "General Surgeon",
+      "set": "Ed Comics Universe",
+      "area": "Port Gellhorn",
+      "overview": "A Ed Comics Universe card somewhere in Port Gellhorn.",
+      "guide": [
+        "Search shops, porches and desks around Port Gellhorn. Exact spot not documented here yet; add it if you find it!"
+      ],
+      "map": null,
+      "sources": [
+        "https://gta.wiki/w/Collectible_Card_Sets"
+      ]
+    },
+    {
+      "id": "card-vicki",
+      "name": "Vicki",
+      "set": "Unknown set",
+      "area": "Port Gellhorn",
+      "overview": "A card hidden in the Starlet Motel.",
+      "guide": [
+        "Starlet Motel office bathroom, next to the toilet."
+      ],
+      "missable": {
+        "chapter": 2,
+        "before": "Checking Out"
+      },
+      "map": null,
+      "sources": [
+        "https://gameriv.com/gta-6-all-points-of-no-return/"
+      ]
+    }
+  ]
+}

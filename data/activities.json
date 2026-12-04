@@ -1,0 +1,495 @@
+{
+  "category": "activities",
+  "title": "Collectibles & Activities",
+  "icon": "🗺️",
+  "description": "Bulk collectibles tracked as counters, plus named WAiNK scan spots. Totals come from community guides and may shift as the game is mapped.",
+  "items": [
+    {
+      "id": "cnt-cocaine-flamingos",
+      "name": "Cocaine Flamingos",
+      "type": "counter",
+      "total": 125,
+      "target": 100,
+      "overview": "Shoot the body of flamingos with a black-and-white beak (decorative ones have yellow-and-black beaks).",
+      "guide": [
+        "Shoot the body of flamingos with a black-and-white beak (decorative ones have yellow-and-black beaks)."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "cnt-magazines-books-comics-book-swaps",
+      "name": "Magazines, Books & Comics + Book Swaps",
+      "type": "counter",
+      "total": 34,
+      "target": 30,
+      "overview": "Read each title once; duplicates don't count. 27 titles plus 7 book swaps.",
+      "guide": [
+        "Read each title once; duplicates don't count. 27 titles plus 7 book swaps."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "cnt-meditations",
+      "name": "Meditations",
+      "type": "counter",
+      "total": 18,
+      "target": 15,
+      "overview": "Ten spots, eight of which both Jason and Lucia can each complete.",
+      "guide": [
+        "Ten spots, eight of which both Jason and Lucia can each complete."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "cnt-playlist-posters",
+      "name": "Playlist Posters",
+      "type": "counter",
+      "total": 5,
+      "target": 5,
+      "overview": "Four in La Perle / Crosstown (The Sniper of La Perle) and one inside The Vault nightclub (The Vault Radio).",
+      "guide": [
+        "Four in La Perle / Crosstown (The Sniper of La Perle) and one inside The Vault nightclub (The Vault Radio)."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "cnt-waink-scans",
+      "name": "WAiNK Scans",
+      "type": "counter",
+      "total": 100,
+      "target": null,
+      "overview": "Scan landmarks, curiosities, Peewees billboards and No Flusher tags with the phone's WAiNK app.",
+      "guide": [
+        "Scan landmarks, curiosities, Peewees billboards and No Flusher tags with the phone's WAiNK app."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "cnt-discovered-styles",
+      "name": "Discovered Styles",
+      "type": "counter",
+      "total": 79,
+      "target": 70,
+      "overview": "45 tattoo-magazine styles and 34 luxury watches.",
+      "guide": [
+        "45 tattoo-magazine styles and 34 luxury watches."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "cnt-base-jumps",
+      "name": "BASE Jumps",
+      "type": "counter",
+      "total": 25,
+      "target": null,
+      "overview": "Reach the launch point, parachute down and finish the ring course. Counts toward the 397-stunt pool.",
+      "guide": [
+        "Reach the launch point, parachute down and finish the ring course. Counts toward the 397-stunt pool."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "cnt-knife-flights",
+      "name": "Knife Flights",
+      "type": "counter",
+      "total": 40,
+      "target": null,
+      "overview": "Fly an aircraft through the marked gap. Counts toward the 397-stunt pool.",
+      "guide": [
+        "Fly an aircraft through the marked gap. Counts toward the 397-stunt pool."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "cnt-under-the-bridge",
+      "name": "Under the Bridge",
+      "type": "counter",
+      "total": 202,
+      "target": null,
+      "overview": "Fly under bridges. Counts toward the 397-stunt pool.",
+      "guide": [
+        "Fly under bridges. Counts toward the 397-stunt pool."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "cnt-kenton-s-underwater-discoveries",
+      "name": "Kenton's Underwater Discoveries",
+      "type": "counter",
+      "total": 33,
+      "target": 33,
+      "overview": "All 33 underwater discoveries plus 5 of 7 treasure sets are needed for 100%. Starts via Kenton after Island Dreams.",
+      "guide": [
+        "All 33 underwater discoveries plus 5 of 7 treasure sets are needed for 100%. Starts via Kenton after Island Dreams."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "cnt-gold-doubloons",
+      "name": "Gold Doubloons",
+      "type": "counter",
+      "total": 99,
+      "target": null,
+      "overview": "Bring diving gear and a metal detector.",
+      "guide": [
+        "Bring diving gear and a metal detector."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-kalaga-lookout",
+      "name": "WAiNK: Kalaga Lookout",
+      "area": "Mount Kalaga National Park",
+      "overview": "A scannable landmark or curiosity in Mount Kalaga National Park.",
+      "guide": [
+        "Travel to Mount Kalaga National Park and look for Kalaga Lookout.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-fairy-lane",
+      "name": "WAiNK: Fairy Lane",
+      "area": "South West Lummox County",
+      "overview": "A scannable landmark or curiosity in South West Lummox County.",
+      "guide": [
+        "Travel to South West Lummox County and look for Fairy Lane.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-big-entrance",
+      "name": "WAiNK: Big Entrance",
+      "area": "Dalton Island",
+      "overview": "A scannable landmark or curiosity in Dalton Island.",
+      "guide": [
+        "Travel to Dalton Island and look for Big Entrance.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-peewees-mariana-county-billboard",
+      "name": "WAiNK: Peewees Mariana County Billboard",
+      "area": "Grassrivers / North Mariana County",
+      "overview": "A scannable landmark or curiosity in Grassrivers / North Mariana County.",
+      "guide": [
+        "Travel to Grassrivers / North Mariana County and look for Peewees Mariana County Billboard.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-junkyard-t-rex",
+      "name": "WAiNK: Junkyard T-Rex",
+      "area": "Mount Kalaga National Park",
+      "overview": "A scannable landmark or curiosity in Mount Kalaga National Park.",
+      "guide": [
+        "Travel to Mount Kalaga National Park and look for Junkyard T-Rex.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-triangler-sculpture",
+      "name": "WAiNK: Triangler Sculpture",
+      "area": "Corsair Key",
+      "overview": "A scannable landmark or curiosity in Corsair Key.",
+      "guide": [
+        "Travel to Corsair Key and look for Triangler Sculpture.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-chariot-to-valhalla",
+      "name": "WAiNK: Chariot to Valhalla",
+      "area": "Lummox County",
+      "overview": "A scannable landmark or curiosity in Lummox County.",
+      "guide": [
+        "Travel to Lummox County and look for Chariot to Valhalla.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-large-lure",
+      "name": "WAiNK: Large Lure",
+      "area": "Ocean Beach",
+      "overview": "A scannable landmark or curiosity in Ocean Beach.",
+      "guide": [
+        "Travel to Ocean Beach and look for Large Lure.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-fossilized-prints",
+      "name": "WAiNK: Fossilized Prints",
+      "area": "Moreau",
+      "overview": "A scannable landmark or curiosity in Moreau.",
+      "guide": [
+        "Travel to Moreau and look for Fossilized Prints.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-lovers-lookout",
+      "name": "WAiNK: Lovers Lookout",
+      "area": "Mount Kalaga National Park",
+      "overview": "A scannable landmark or curiosity in Mount Kalaga National Park.",
+      "guide": [
+        "Travel to Mount Kalaga National Park and look for Lovers Lookout.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-pet-cemetery",
+      "name": "WAiNK: Pet Cemetery",
+      "area": "Grayson",
+      "overview": "A scannable landmark or curiosity in Grayson.",
+      "guide": [
+        "Travel to Grayson and look for Pet Cemetery.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-c0-b8-engine",
+      "name": "WAiNK: C0-B8 Engine",
+      "area": "Moreau",
+      "overview": "A scannable landmark or curiosity in Moreau.",
+      "guide": [
+        "Travel to Moreau and look for C0-B8 Engine.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-c0-b8-fairing",
+      "name": "WAiNK: C0-B8 Fairing",
+      "area": "Featherstone Islands",
+      "overview": "A scannable landmark or curiosity in Featherstone Islands.",
+      "guide": [
+        "Travel to Featherstone Islands and look for C0-B8 Fairing.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-fingerpost",
+      "name": "WAiNK: Fingerpost",
+      "area": "Permit Keys",
+      "overview": "A scannable landmark or curiosity in Permit Keys.",
+      "guide": [
+        "Travel to Permit Keys and look for Fingerpost.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-desert-island-piano",
+      "name": "WAiNK: Desert Island Piano",
+      "area": "Shoeless Keys",
+      "overview": "A scannable landmark or curiosity in Shoeless Keys.",
+      "guide": [
+        "Travel to Shoeless Keys and look for Desert Island Piano.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-neptune-rises",
+      "name": "WAiNK: Neptune Rises",
+      "area": "Washington Beach",
+      "overview": "A scannable landmark or curiosity in Washington Beach.",
+      "guide": [
+        "Travel to Washington Beach and look for Neptune Rises.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-princess-robot-bubblegum-statue",
+      "name": "WAiNK: Princess Robot Bubblegum Statue",
+      "area": "Washington Beach (Y Hotel)",
+      "overview": "A scannable landmark or curiosity in Washington Beach (Y Hotel).",
+      "guide": [
+        "Travel to Washington Beach (Y Hotel) and look for Princess Robot Bubblegum Statue.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-noflusher-tag-positano-towers",
+      "name": "WAiNK: NoFlusher Tag, Positano Towers",
+      "area": "Ocean Beach",
+      "overview": "A scannable landmark or curiosity in Ocean Beach.",
+      "guide": [
+        "Travel to Ocean Beach and look for NoFlusher Tag, Positano Towers.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-noflusher-tag-wash-haus",
+      "name": "WAiNK: NoFlusher Tag, Wash Haus",
+      "area": "Washington Beach",
+      "overview": "A scannable landmark or curiosity in Washington Beach.",
+      "guide": [
+        "Travel to Washington Beach and look for NoFlusher Tag, Wash Haus.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-wreck-of-the-meerwunder",
+      "name": "WAiNK: Wreck of the Meerwunder",
+      "area": "Featherstone Islands",
+      "overview": "A scannable landmark or curiosity in Featherstone Islands.",
+      "guide": [
+        "Travel to Featherstone Islands and look for Wreck of the Meerwunder.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-wetman-bay-carcass",
+      "name": "WAiNK: Wetman Bay Carcass",
+      "area": "Wetman Bay",
+      "overview": "A scannable landmark or curiosity in Wetman Bay.",
+      "guide": [
+        "Travel to Wetman Bay and look for Wetman Bay Carcass.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-goose-key-carcass",
+      "name": "WAiNK: Goose Key Carcass",
+      "area": "Mile Zero Air Station",
+      "overview": "A scannable landmark or curiosity in Mile Zero Air Station.",
+      "guide": [
+        "Travel to Mile Zero Air Station and look for Goose Key Carcass.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    },
+    {
+      "id": "waink-c0-b8-debris",
+      "name": "WAiNK: C0-B8 Debris",
+      "area": "Featherstone Islands",
+      "overview": "A scannable landmark or curiosity in Featherstone Islands.",
+      "guide": [
+        "Travel to Featherstone Islands and look for C0-B8 Debris.",
+        "Open WAiNK on the phone when prompted and scan it."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-collectibles-guide/"
+      ]
+    }
+  ]
+}

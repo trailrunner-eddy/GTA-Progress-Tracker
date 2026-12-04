@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4096" height="4096" viewBox="0 0 4096 4096">
+<rect width="100%" height="100%" fill="#0e2a3a"/>
+<line x1="0" y1="0" x2="0" y2="4096" stroke="#1c4256" stroke-width="3"/><line x1="0" y1="0" x2="4096" y2="0" stroke="#1c4256" stroke-width="3"/>
+<line x1="256" y1="0" x2="256" y2="4096" stroke="#1c4256" stroke-width="3"/><line x1="0" y1="256" x2="4096" y2="256" stroke="#1c4256" stroke-width="3"/>
+<line x1="512" y1="0" x2="512" y2="4096" stroke="#1c4256" stroke-width="3"/><line x1="0" y1="512" x2="4096" y2="512" stroke="#1c4256" stroke-width="3"/>
+<line x1="768" y1="0" x2="768" y2="4096" stroke="#1c4256" stroke-width="3"/><line x1="0" y1="768" x2="4096" y2="768" stroke="#1c4256" stroke-width="3"/>
+<line x1="1024" y1="0" x2="1024" y2="4096" stroke="#1c4256" stroke-width="3"/><line x1="0" y1="1024" x2="4096" y2="1024" stroke="#1c4256" stroke-width="3"/>
+<line x1="1280" y1="0" x2="1280" y2="4096" stroke="#1c4256" stroke-width="3"/><line x1="0" y1="1280" x2="4096" y2="1280" stroke="#1c4256" stroke-width="3"/>
+<line x1="1536" y1="0" x2="1536" y2="4096" stroke="#1c4256" stroke-width="3"/><line x1="0" y1="1536" x2="4096" y2="1536" stroke="#1c4256" stroke-width="3"/>
+<line x1="1792" y1="0" x2="1792" y2="4096" stroke="#1c4256" stroke-width="3"/><line x1="0" y1="1792" x2="4096" y2="1792" stroke="#1c4256" stroke-width="3"/>
+<line x1="2048" y1="0" x2="2048" y2="4096" stroke="#1c4256" stroke-width="3"/><line x1="0" y1="2048" x2="4096" y2="2048" stroke="#1c4256" stroke-width="3"/>
+<line x1="2304" y1="0" x2="2304" y2="4096" stroke="#1c4256" stroke-width="3"/><line x1="0" y1="2304" x2="4096" y2="2304" stroke="#1c4256" stroke-width="3"/>
+<line x1="2560" y1="0" x2="2560" y2="4096" stroke="#1c4256" stroke-width="3"/><line x1="0" y1="2560" x2="4096" y2="2560" stroke="#1c4256" stroke-width="3"/>
+<line x1="2816" y1="0" x2="2816" y2="4096" stroke="#1c4256" stroke-width="3"/><line x1="0" y1="2816" x2="4096" y2="2816" stroke="#1c4256" stroke-width="3"/>
+<line x1="3072" y1="0" x2="3072" y2="4096" stroke="#1c4256" stroke-width="3"/><line x1="0" y1="3072" x2="4096" y2="3072" stroke="#1c4256" stroke-width="3"/>
+<line x1="3328" y1="0" x2="3328" y2="4096" stroke="#1c4256" stroke-width="3"/><line x1="0" y1="3328" x2="4096" y2="3328" stroke="#1c4256" stroke-width="3"/>
+<line x1="3584" y1="0" x2="3584" y2="4096" stroke="#1c4256" stroke-width="3"/><line x1="0" y1="3584" x2="4096" y2="3584" stroke="#1c4256" stroke-width="3"/>
+<line x1="3840" y1="0" x2="3840" y2="4096" stroke="#1c4256" stroke-width="3"/><line x1="0" y1="3840" x2="4096" y2="3840" stroke="#1c4256" stroke-width="3"/>
+<line x1="4096" y1="0" x2="4096" y2="4096" stroke="#1c4256" stroke-width="3"/><line x1="0" y1="4096" x2="4096" y2="4096" stroke="#1c4256" stroke-width="3"/>
+<rect x="600" y="500" width="1500" height="1300" rx="120" fill="#3b5a3a" opacity="0.85"/>
+<text x="1350.0" y="1150.0" fill="#e8e1c8" font-family="sans-serif" font-size="110" text-anchor="middle">Lummox County</text>
+<rect x="2100" y="500" width="1500" height="1300" rx="120" fill="#4a5a35" opacity="0.85"/>
+<text x="2850.0" y="1150.0" fill="#e8e1c8" font-family="sans-serif" font-size="110" text-anchor="middle">Kelly County</text>
+<rect x="1300" y="1800" width="1500" height="900" rx="120" fill="#3d5248" opacity="0.85"/>
+<text x="2050.0" y="2250.0" fill="#e8e1c8" font-family="sans-serif" font-size="110" text-anchor="middle">Leonard County</text>
+<rect x="2000" y="2700" width="1500" height="1000" rx="120" fill="#5a4a3a" opacity="0.85"/>
+<text x="2750.0" y="3200.0" fill="#e8e1c8" font-family="sans-serif" font-size="110" text-anchor="middle">Vice-Dale County</text>
+<rect x="500" y="2800" width="1400" height="1000" rx="120" fill="#2f4f55" opacity="0.85"/>
+<text x="1200.0" y="3300.0" fill="#e8e1c8" font-family="sans-serif" font-size="110" text-anchor="middle">Mariana County</text>
+<text x="2048.0" y="3976" fill="#ff5fa2" font-family="sans-serif" font-size="90" text-anchor="middle">Placeholder map: add your own image as assets/map.jpg (see README)</text>
+</svg>

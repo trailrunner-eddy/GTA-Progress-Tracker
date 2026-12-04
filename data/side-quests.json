@@ -1,0 +1,1302 @@
+{
+  "category": "side-quests",
+  "title": "Side Quests",
+  "icon": "🕵️",
+  "description": "Strangers & Freaks style side quests found out in the world. Overviews are spoiler-light; click to reveal the step-by-step guide.",
+  "items": [
+    {
+      "id": "sq-alvan-gellhorn-s-missing-tourists",
+      "name": "Gellhorn's Missing Tourists",
+      "character": "Alvan",
+      "chapter": 2,
+      "start": "Look at the missing-persons photos on the Starlet Motel lobby wall, then find the bunker across from Moses' garage in Port Gellhorn.",
+      "overview": "Some tourists have gone missing around Port Gellhorn and a few photos on a motel wall don't sit right with you. Follow the trail.",
+      "guide": [
+        "Check the three missing-persons photos on the Starlet Motel lobby wall. This saves a tip-line number to your phone (you can't call it yet).",
+        "Head to the bunker across the street from Moses' garage in Port Gellhorn. Skip the front door, it slams shut on you.",
+        "Go around to the back right-hand corner and crawl in through the small gap.",
+        "Inside, turn left, pass through the red-lit darkroom and enter the trophy room.",
+        "Zoom in on each of the three photos in the lockers to save them to your phone.",
+        "Photo 1 (tree): Go to the lake west of the strip. Find the sunken car near the main road. Come in from the west side; driving too deep will drown your car. Interact with it, then call the tip line.",
+        "Photo 2 (junkyard): North of the lake, find the junkyard beside the Pay 'n' Spray. Work your way around the back without alerting anyone. Open the trunk of the pink car with the PRTYGRL plate near the fence, then call the tip line.",
+        "Photo 3 (trailer park): Go north to the water tower; the trailer park is behind it. In the green trailer, interact with the middle of the floor. Both Jason and Lucia need to be active for this step. Call the tip line again."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-creepy-photos-missing-persons-side-mission-in-gta-6-chapter-2",
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/"
+      ],
+      "missable": {
+        "chapter": 2,
+        "before": "Checking Out",
+        "note": "Reported as likely lost once you move to Vice City; unconfirmed."
+      },
+      "countsForStrangersAndFreaks": true,
+      "area": "Port Gellhorn"
+    },
+    {
+      "id": "sq-alvan-missing-person-return-to-the-trophy-room",
+      "name": "Missing Person (Return to the Trophy Room)",
+      "character": "Alvan",
+      "chapter": 2,
+      "start": "Unlocks after all three tip-line calls in Gellhorn's Missing Tourists.",
+      "overview": "The voice on the tip line wants to meet. Where else but the place it all started?",
+      "guide": [
+        "After the third tip-line call you are told to meet at the trophy room.",
+        "Go back in through the same crawl gap at the rear of the bunker.",
+        "Lucia has to be the one who enters.",
+        "The ending changes depending on whether you go in alone or together. Make a save first if you want to see both."
+      ],
+      "map": null,
+      "sources": [
+        "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-creepy-photos-missing-persons-side-mission-in-gta-6-chapter-2",
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/"
+      ],
+      "missable": {
+        "chapter": 2,
+        "before": "Checking Out",
+        "note": "Reported as likely lost once you move to Vice City; unconfirmed."
+      },
+      "countsForStrangersAndFreaks": true,
+      "area": "Port Gellhorn"
+    },
+    {
+      "id": "sq-shirley-get-shirley-s-rum",
+      "name": "Get Shirley's Rum",
+      "character": "Shirley",
+      "chapter": 1,
+      "start": "After the main mission Pipework, visit your neighbour Shirley in Key Lento.",
+      "overview": "Your neighbour has a simple request and a thirst to match.",
+      "guide": [
+        "Finish Pipework, then visit Shirley next door in Key Lento.",
+        "Buy the rum at Three Sheets Liquor and bring it back."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://powerupgaming.co.uk/2026/11/27/gta-6-all-missable-content-in-story-mode/"
+      ],
+      "missable": {
+        "chapter": 1,
+        "before": "Tourist Trap"
+      },
+      "countsForStrangersAndFreaks": false,
+      "area": "Key Lento"
+    },
+    {
+      "id": "sq-shirley-steal-the-scooter",
+      "name": "Steal the Scooter",
+      "character": "Shirley",
+      "chapter": 1,
+      "start": "Talk to Shirley again after delivering her rum.",
+      "overview": "Shirley has a grudge involving a mobility scooter.",
+      "guide": [
+        "After the rum, talk to Shirley again.",
+        "Steal Peggy's mobility scooter and bring it back."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://powerupgaming.co.uk/2026/11/27/gta-6-all-missable-content-in-story-mode/"
+      ],
+      "missable": {
+        "chapter": 1,
+        "before": "Tourist Trap"
+      },
+      "countsForStrangersAndFreaks": false,
+      "area": "Key Lento"
+    },
+    {
+      "id": "sq-kenton-search-the-dive-sites",
+      "name": "Search the Dive Sites",
+      "character": "Kenton",
+      "chapter": 1,
+      "start": "Kenton is added to the map after Island Dreams (his shop is on the Key Lento waterfront).",
+      "overview": "Kenton the treasure hunter needs a diver who doesn't ask many questions.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Kenton is added to the map after Island Dreams (his shop is on the Key Lento waterfront).",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "area": "Key Lento"
+    },
+    {
+      "id": "sq-kenton-check-in-with-kenton",
+      "name": "Check in with Kenton",
+      "character": "Kenton",
+      "chapter": 1,
+      "start": "Kenton is added to the map after Island Dreams (his shop is on the Key Lento waterfront).",
+      "overview": "Kenton the treasure hunter needs a diver who doesn't ask many questions.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Kenton is added to the map after Island Dreams (his shop is on the Key Lento waterfront).",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "area": "Key Lento"
+    },
+    {
+      "id": "sq-kenton-maritime-dispute",
+      "name": "Maritime Dispute",
+      "character": "Kenton",
+      "chapter": 1,
+      "start": "Kenton is added to the map after Island Dreams (his shop is on the Key Lento waterfront).",
+      "overview": "Kenton the treasure hunter needs a diver who doesn't ask many questions.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Kenton is added to the map after Island Dreams (his shop is on the Key Lento waterfront).",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "area": "Key Lento"
+    },
+    {
+      "id": "sq-cal-catch-a-bigger-fish",
+      "name": "Catch a Bigger Fish",
+      "character": "Cal",
+      "chapter": 1,
+      "start": "Cal texts Jason after Feng Shui.",
+      "overview": "Cal has an idea. Cal always has an idea.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Cal texts Jason after Feng Shui.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-kirk-search-for-the-skunk-ape",
+      "name": "Search for the Skunk Ape",
+      "character": "Kirk",
+      "chapter": 1,
+      "start": "Find Kirk's flyer at Skeeter's Bar in Hamlet. Night only.",
+      "overview": "A cryptid enthusiast swears something big lives in the swamp.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Find Kirk's flyer at Skeeter's Bar in Hamlet. Night only.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": true,
+      "area": "Hamlet"
+    },
+    {
+      "id": "sq-kirk-search-for-tree-effigies",
+      "name": "Search for Tree Effigies",
+      "character": "Kirk",
+      "chapter": 1,
+      "start": "Find Kirk's flyer at Skeeter's Bar in Hamlet.",
+      "overview": "A cryptid enthusiast swears something big lives in the swamp.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Find Kirk's flyer at Skeeter's Bar in Hamlet.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": true,
+      "area": "Hamlet"
+    },
+    {
+      "id": "sq-kirk-help-kirk-find-mr-mangrove",
+      "name": "Help Kirk Find Mr. Mangrove",
+      "character": "Kirk",
+      "chapter": 1,
+      "start": "Find Kirk's flyer at Skeeter's Bar in Hamlet. Night only.",
+      "overview": "A cryptid enthusiast swears something big lives in the swamp.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Find Kirk's flyer at Skeeter's Bar in Hamlet. Night only.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": true,
+      "area": "Hamlet"
+    },
+    {
+      "id": "sq-dr-merle-the-final-flush",
+      "name": "The Final Flush",
+      "character": "Dr. Merle",
+      "chapter": 1,
+      "start": "Scan a No Flusher poster/tag with the WAiNK app (one is at the campground in east Watson Bay).",
+      "overview": "Who is behind all those No Flusher tags?",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Scan a No Flusher poster/tag with the WAiNK app (one is at the campground in east Watson Bay).",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": true
+    },
+    {
+      "id": "sq-freddie-retest-freddie-s-defenses",
+      "name": "Retest Freddie's Defenses",
+      "character": "Freddie",
+      "chapter": 1,
+      "start": "Break into Freddie's bunker in north Leonard County and wait for him to contact you.",
+      "overview": "A prepper wants proof his bunker can keep people out.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Break into Freddie's bunker in north Leonard County and wait for him to contact you.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": true,
+      "area": "Leonard County"
+    },
+    {
+      "id": "sq-dodos-rising-bring-out-the-chimp",
+      "name": "Bring Out the Chimp",
+      "character": "Dodos Rising",
+      "chapter": 1,
+      "start": "Find the protesters south of VCIA.",
+      "overview": "An activist group with big causes and questionable methods.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Find the protesters south of VCIA.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "area": "Vice-Dale County"
+    },
+    {
+      "id": "sq-dodos-rising-sisters-of-the-sea",
+      "name": "Sisters of the Sea",
+      "character": "Dodos Rising",
+      "chapter": 1,
+      "start": "Find the protesters south of VCIA.",
+      "overview": "An activist group with big causes and questionable methods.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Find the protesters south of VCIA.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "area": "Vice-Dale County"
+    },
+    {
+      "id": "sq-dodos-rising-twin-flames",
+      "name": "Twin Flames",
+      "character": "Dodos Rising",
+      "chapter": 1,
+      "start": "Find the protesters south of VCIA.",
+      "overview": "An activist group with big causes and questionable methods.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Find the protesters south of VCIA.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "area": "Vice-Dale County"
+    },
+    {
+      "id": "sq-dodos-rising-dodo-rise",
+      "name": "Dodo Rise",
+      "character": "Dodos Rising",
+      "chapter": 1,
+      "start": "Find the protesters south of VCIA.",
+      "overview": "An activist group with big causes and questionable methods.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Find the protesters south of VCIA.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "area": "Vice-Dale County"
+    },
+    {
+      "id": "sq-scarlet-scarlet-sun",
+      "name": "Scarlet Sun",
+      "character": "Scarlet",
+      "chapter": 1,
+      "start": "Visit Scarlet on the main road in Grayson and accept an aura reading.",
+      "overview": "A roadside psychic offers to read your aura.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Visit Scarlet on the main road in Grayson and accept an aura reading.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "area": "Grayson"
+    },
+    {
+      "id": "sq-kyle-check-out-mckittrick-farm",
+      "name": "Check Out McKittrick Farm",
+      "character": "Kyle",
+      "chapter": 2,
+      "start": "Read Kyle's flyer outside reception at the Starlet Motel in Port Gellhorn.",
+      "overview": "A motel neighbour with a side business.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Read Kyle's flyer outside reception at the Starlet Motel in Port Gellhorn.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": true,
+      "area": "Port Gellhorn"
+    },
+    {
+      "id": "sq-kyle-collect-chemicals-for-kyle",
+      "name": "Collect Chemicals for Kyle",
+      "character": "Kyle",
+      "chapter": 2,
+      "start": "Read Kyle's flyer outside reception at the Starlet Motel in Port Gellhorn.",
+      "overview": "A motel neighbour with a side business.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Read Kyle's flyer outside reception at the Starlet Motel in Port Gellhorn.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": true,
+      "area": "Port Gellhorn"
+    },
+    {
+      "id": "sq-kyle-buddy",
+      "name": "Buddy?",
+      "character": "Kyle",
+      "chapter": 2,
+      "start": "Read Kyle's flyer outside reception at the Starlet Motel in Port Gellhorn.",
+      "overview": "A motel neighbour with a side business.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Read Kyle's flyer outside reception at the Starlet Motel in Port Gellhorn.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": true,
+      "area": "Port Gellhorn"
+    },
+    {
+      "id": "sq-moses-steal-vehicles-for-moses",
+      "name": "Steal Vehicles for Moses",
+      "character": "Moses",
+      "chapter": 2,
+      "start": "Unlocked by the main mission Daily Driver.",
+      "overview": "Moses always needs more cars.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Unlocked by the main mission Daily Driver.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false,
+      "area": "Port Gellhorn"
+    },
+    {
+      "id": "sq-moses-collect-moses-gift",
+      "name": "Collect Moses' Gift",
+      "character": "Moses",
+      "chapter": 2,
+      "start": "Unlocked by the main mission Daily Driver.",
+      "overview": "Moses always needs more cars.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Unlocked by the main mission Daily Driver.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false,
+      "area": "Port Gellhorn"
+    },
+    {
+      "id": "sq-bret-vogel-veteran-hunted",
+      "name": "Veteran Hunted",
+      "character": "Bret Vogel",
+      "chapter": 2,
+      "start": "Jason only, after Coffee Break, in north Lummox County.",
+      "overview": "A veteran out in the woods has a job for a fellow vet.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Jason only, after Coffee Break, in north Lummox County.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "playable": "Jason",
+      "area": "Lummox County"
+    },
+    {
+      "id": "sq-bret-vogel-bret-s-target-decks",
+      "name": "Bret's Target Decks",
+      "character": "Bret Vogel",
+      "chapter": 2,
+      "start": "Jason only, after Coffee Break, in north Lummox County.",
+      "overview": "A veteran out in the woods has a job for a fellow vet.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Jason only, after Coffee Break, in north Lummox County.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "playable": "Jason",
+      "area": "Lummox County"
+    },
+    {
+      "id": "sq-billy-thrillbillies",
+      "name": "Thrillbillies",
+      "character": "Billy",
+      "chapter": 2,
+      "start": "Billy is added to the map after Coffee Break.",
+      "overview": "Billy and his crew are always up to something loud.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Billy is added to the map after Coffee Break.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-billy-twist-wrist-smash-grab",
+      "name": "Twist Wrist, Smash, Grab",
+      "character": "Billy",
+      "chapter": 2,
+      "start": "Billy is added to the map after Coffee Break.",
+      "overview": "Billy and his crew are always up to something loud.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Billy is added to the map after Coffee Break.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-billy-mall-rats",
+      "name": "Mall Rats",
+      "character": "Billy",
+      "chapter": 2,
+      "start": "Billy is added to the map after Coffee Break.",
+      "overview": "Billy and his crew are always up to something loud.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Billy is added to the map after Coffee Break.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-billy-the-impaler",
+      "name": "The Impaler",
+      "character": "Billy",
+      "chapter": 2,
+      "start": "Billy is added to the map after Coffee Break.",
+      "overview": "Billy and his crew are always up to something loud.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Billy is added to the map after Coffee Break.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-billy-hometown-heroes",
+      "name": "Hometown Heroes",
+      "character": "Billy",
+      "chapter": 2,
+      "start": "Billy is added to the map after Coffee Break.",
+      "overview": "Billy and his crew are always up to something loud.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Billy is added to the map after Coffee Break.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-apex-no-paws-clause",
+      "name": "No Paws Clause",
+      "character": "Apex",
+      "chapter": 3,
+      "start": "Outside Boobie's apartment at night.",
+      "overview": "Someone outside Boobie's place has a favour to ask.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Outside Boobie's apartment at night.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-yago-join-a-street-race",
+      "name": "Join a Street Race",
+      "character": "Yago",
+      "chapter": 3,
+      "start": "Jason only, added after Dealer's Choice.",
+      "overview": "Yago lives for street racing.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Jason only, added after Dealer's Choice.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "playable": "Jason",
+      "countsForStrangersAndFreaks": true
+    },
+    {
+      "id": "sq-yago-bumper-to-bumper",
+      "name": "Bumper to Bumper",
+      "character": "Yago",
+      "chapter": 3,
+      "start": "Jason only, added after Dealer's Choice.",
+      "overview": "Yago lives for street racing.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Jason only, added after Dealer's Choice.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "playable": "Jason",
+      "countsForStrangersAndFreaks": true
+    },
+    {
+      "id": "sq-yago-race-against-yago",
+      "name": "Race Against Yago",
+      "character": "Yago",
+      "chapter": 3,
+      "start": "Jason only, added after Dealer's Choice.",
+      "overview": "Yago lives for street racing.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Jason only, added after Dealer's Choice.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "missable": {
+        "chapter": 3,
+        "before": "The Cartel Heist",
+        "note": "Time-limited invite; accept as soon as it appears."
+      },
+      "playable": "Jason",
+      "countsForStrangersAndFreaks": true
+    },
+    {
+      "id": "sq-yago-brother-to-brother",
+      "name": "Brother to Brother",
+      "character": "Yago",
+      "chapter": 3,
+      "start": "Jason only, added after Dealer's Choice.",
+      "overview": "Yago lives for street racing.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Jason only, added after Dealer's Choice.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "playable": "Jason",
+      "countsForStrangersAndFreaks": true
+    },
+    {
+      "id": "sq-andy-climbing-the-cellerichain",
+      "name": "Climbing the Cellerichain",
+      "character": "Andy",
+      "chapter": 3,
+      "start": "Lucia only, after Mami Knows Best and Car Service.",
+      "overview": "Andy has a business opportunity. It is definitely not a pyramid scheme.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Lucia only, after Mami Knows Best and Car Service.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "playable": "Lucia",
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-andy-pay-the-cellerica-fee",
+      "name": "Pay the Cellerica Fee",
+      "character": "Andy",
+      "chapter": 3,
+      "start": "Lucia only, after Mami Knows Best and Car Service.",
+      "overview": "Andy has a business opportunity. It is definitely not a pyramid scheme.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Lucia only, after Mami Knows Best and Car Service.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "playable": "Lucia",
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-andy-peach",
+      "name": "Peach!",
+      "character": "Andy",
+      "chapter": 3,
+      "start": "Lucia only, after Mami Knows Best and Car Service.",
+      "overview": "Andy has a business opportunity. It is definitely not a pyramid scheme.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Lucia only, after Mami Knows Best and Car Service.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "playable": "Lucia",
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-andy-read-the-label",
+      "name": "Read the Label",
+      "character": "Andy",
+      "chapter": 3,
+      "start": "Lucia only, after Mami Knows Best and Car Service.",
+      "overview": "Andy has a business opportunity. It is definitely not a pyramid scheme.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Lucia only, after Mami Knows Best and Car Service.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "playable": "Lucia",
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-andy-puff-puff-pass",
+      "name": "Puff Puff Pass",
+      "character": "Andy",
+      "chapter": 3,
+      "start": "Lucia only, after Mami Knows Best and Car Service.",
+      "overview": "Andy has a business opportunity. It is definitely not a pyramid scheme.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Lucia only, after Mami Knows Best and Car Service.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "playable": "Lucia",
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-yasmani-yasmani-s-jewelry-jobs",
+      "name": "Yasmani's Jewelry Jobs",
+      "character": "Yasmani",
+      "chapter": 3,
+      "start": "From Yasmani the fence after Boobie Time.",
+      "overview": "A fence with a long list of jobs.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: From Yasmani the fence after Boobie Time.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-yasmani-yasmani-s-atm-jobs",
+      "name": "Yasmani's ATM Jobs",
+      "character": "Yasmani",
+      "chapter": 3,
+      "start": "From Yasmani the fence after Boobie Time.",
+      "overview": "A fence with a long list of jobs.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: From Yasmani the fence after Boobie Time.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-yasmani-yasmani-s-payday-loan-jobs",
+      "name": "Yasmani's Payday Loan Jobs",
+      "character": "Yasmani",
+      "chapter": 3,
+      "start": "From Yasmani the fence after Boobie Time.",
+      "overview": "A fence with a long list of jobs.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: From Yasmani the fence after Boobie Time.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-yasmani-steal-the-gold-blammer",
+      "name": "Steal the Gold Blammer",
+      "character": "Yasmani",
+      "chapter": 3,
+      "start": "From Yasmani the fence after Boobie Time.",
+      "overview": "A fence with a long list of jobs.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: From Yasmani the fence after Boobie Time.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-yasmani-yasmani-s-bank-jobs",
+      "name": "Yasmani's Bank Jobs",
+      "character": "Yasmani",
+      "chapter": 3,
+      "start": "From Yasmani the fence after Boobie Time.",
+      "overview": "A fence with a long list of jobs.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: From Yasmani the fence after Boobie Time.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-yasmani-that-s-where-the-money-is",
+      "name": "That's Where the Money Is...",
+      "character": "Yasmani",
+      "chapter": 3,
+      "start": "From Yasmani the fence after Boobie Time.",
+      "overview": "A fence with a long list of jobs.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: From Yasmani the fence after Boobie Time.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-yasmani-tail-the-security-van",
+      "name": "Tail the Security Van",
+      "character": "Yasmani",
+      "chapter": 3,
+      "start": "From Yasmani the fence after Boobie Time.",
+      "overview": "A fence with a long list of jobs.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: From Yasmani the fence after Boobie Time.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-randy-randy-s-wish-list",
+      "name": "Randy's Wish List",
+      "character": "Randy",
+      "chapter": 3,
+      "start": "Available after Clonin' Keys, Makin' Gs.",
+      "overview": "Randy wants specific cars and isn't picky about how you get them.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Available after Clonin' Keys, Makin' Gs.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ]
+    },
+    {
+      "id": "sq-randy-steal-the-coquette-d10",
+      "name": "Steal the Coquette D10",
+      "character": "Randy",
+      "chapter": 3,
+      "start": "Available after Clonin' Keys, Makin' Gs.",
+      "overview": "Randy wants specific cars and isn't picky about how you get them.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Available after Clonin' Keys, Makin' Gs.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ]
+    },
+    {
+      "id": "sq-randy-dale-mamba",
+      "name": "Dale Mamba",
+      "character": "Randy",
+      "chapter": 3,
+      "start": "Available after Clonin' Keys, Makin' Gs.",
+      "overview": "Randy wants specific cars and isn't picky about how you get them.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Available after Clonin' Keys, Makin' Gs.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ]
+    },
+    {
+      "id": "sq-randy-mansion-thrax",
+      "name": "Mansion Thrax",
+      "character": "Randy",
+      "chapter": 3,
+      "start": "Available after Clonin' Keys, Makin' Gs.",
+      "overview": "Randy wants specific cars and isn't picky about how you get them.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Available after Clonin' Keys, Makin' Gs.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ]
+    },
+    {
+      "id": "sq-randy-delivery-day",
+      "name": "Delivery Day",
+      "character": "Randy",
+      "chapter": 3,
+      "start": "Available after Clonin' Keys, Makin' Gs.",
+      "overview": "Randy wants specific cars and isn't picky about how you get them.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Available after Clonin' Keys, Makin' Gs.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ]
+    },
+    {
+      "id": "sq-randy-collect-the-tempesta",
+      "name": "Collect the Tempesta",
+      "character": "Randy",
+      "chapter": 3,
+      "start": "Available after Clonin' Keys, Makin' Gs.",
+      "overview": "Randy wants specific cars and isn't picky about how you get them.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Available after Clonin' Keys, Makin' Gs.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ]
+    },
+    {
+      "id": "sq-tyrone-take-out-kitty-litter",
+      "name": "Take Out Kitty Litter",
+      "character": "Tyrone",
+      "chapter": 3,
+      "start": "Available after Here, Kitty Kitty.",
+      "overview": "Tyrone wants some labs shut down.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Available after Here, Kitty Kitty.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-tyrone-spin-on-this",
+      "name": "Spin On This",
+      "character": "Tyrone",
+      "chapter": 3,
+      "start": "Available after Here, Kitty Kitty.",
+      "overview": "Tyrone wants some labs shut down.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Available after Here, Kitty Kitty.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-papa-audacity-the-unknown-stuntman",
+      "name": "The Unknown Stuntman",
+      "character": "Papa Audacity",
+      "chapter": 3,
+      "start": "Visit Papa Audacity on Ocean Beach in Vice City.",
+      "overview": "An influencer with a big launch and even bigger stunts.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Visit Papa Audacity on Ocean Beach in Vice City.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": true,
+      "area": "Ocean Beach"
+    },
+    {
+      "id": "sq-papa-audacity-trial-by-tire",
+      "name": "Trial by Tire",
+      "character": "Papa Audacity",
+      "chapter": 3,
+      "start": "Visit Papa Audacity on Ocean Beach in Vice City.",
+      "overview": "An influencer with a big launch and even bigger stunts.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Visit Papa Audacity on Ocean Beach in Vice City.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": true,
+      "area": "Ocean Beach"
+    },
+    {
+      "id": "sq-papa-audacity-quit-your-job-sell-your-house",
+      "name": "Quit Your Job, Sell Your House",
+      "character": "Papa Audacity",
+      "chapter": 3,
+      "start": "Visit Papa Audacity on Ocean Beach in Vice City.",
+      "overview": "An influencer with a big launch and even bigger stunts.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Visit Papa Audacity on Ocean Beach in Vice City.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": true,
+      "area": "Ocean Beach"
+    },
+    {
+      "id": "sq-papa-audacity-audacity-stunts",
+      "name": "AudaCity Stunts",
+      "character": "Papa Audacity",
+      "chapter": 3,
+      "start": "Visit Papa Audacity on Ocean Beach in Vice City.",
+      "overview": "An influencer with a big launch and even bigger stunts.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Visit Papa Audacity on Ocean Beach in Vice City.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": true,
+      "area": "Ocean Beach"
+    },
+    {
+      "id": "sq-papa-audacity-catching-a-whale",
+      "name": "Catching a Whale",
+      "character": "Papa Audacity",
+      "chapter": 3,
+      "start": "Visit Papa Audacity on Ocean Beach in Vice City.",
+      "overview": "An influencer with a big launch and even bigger stunts.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Visit Papa Audacity on Ocean Beach in Vice City.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": true,
+      "area": "Ocean Beach"
+    },
+    {
+      "id": "sq-papa-audacity-the-audacity",
+      "name": "The Audacity",
+      "character": "Papa Audacity",
+      "chapter": 3,
+      "start": "Visit Papa Audacity on Ocean Beach in Vice City.",
+      "overview": "An influencer with a big launch and even bigger stunts.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Visit Papa Audacity on Ocean Beach in Vice City.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "countsForStrangersAndFreaks": true,
+      "area": "Ocean Beach"
+    },
+    {
+      "id": "sq-eddie-acosta-attend-eddie-acosta-s-party",
+      "name": "Attend Eddie Acosta's Party",
+      "character": "Eddie Acosta",
+      "chapter": 4,
+      "start": "You get Eddie's contact at the bar during Pool Party; he calls a few days later.",
+      "overview": "An invitation you might want to accept.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: You get Eddie's contact at the bar during Pool Party; he calls a few days later.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "missable": {
+        "chapter": 4,
+        "before": "Sunset"
+      },
+      "countsForStrangersAndFreaks": false
+    },
+    {
+      "id": "sq-pilot-pete-the-last-mile-passing-the-torch",
+      "name": "The Last Mile: Passing the Torch",
+      "character": "Pilot Pete",
+      "chapter": 4,
+      "start": "Pete texts Jason shortly after Pool Party.",
+      "overview": "A pilot with packages that need delivering, no questions asked.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Pete texts Jason shortly after Pool Party.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "playable": "Jason",
+      "countsForStrangersAndFreaks": true
+    },
+    {
+      "id": "sq-pilot-pete-the-last-mile-backseat-pilot",
+      "name": "The Last Mile: Backseat Pilot",
+      "character": "Pilot Pete",
+      "chapter": 4,
+      "start": "Pete texts Jason shortly after Pool Party.",
+      "overview": "A pilot with packages that need delivering, no questions asked.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Pete texts Jason shortly after Pool Party.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "playable": "Jason",
+      "countsForStrangersAndFreaks": true
+    },
+    {
+      "id": "sq-pilot-pete-pete-s-deliveries-southpoint-airfield",
+      "name": "Pete's Deliveries: Southpoint Airfield",
+      "character": "Pilot Pete",
+      "chapter": 4,
+      "start": "Pete texts Jason shortly after Pool Party.",
+      "overview": "A pilot with packages that need delivering, no questions asked.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Pete texts Jason shortly after Pool Party.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "playable": "Jason",
+      "countsForStrangersAndFreaks": true
+    },
+    {
+      "id": "sq-pilot-pete-pete-s-deliveries-avery-allen-co",
+      "name": "Pete's Deliveries: Avery Allen & Co.",
+      "character": "Pilot Pete",
+      "chapter": 4,
+      "start": "Pete texts Jason shortly after Pool Party.",
+      "overview": "A pilot with packages that need delivering, no questions asked.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Pete texts Jason shortly after Pool Party.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "playable": "Jason",
+      "countsForStrangersAndFreaks": true
+    },
+    {
+      "id": "sq-pilot-pete-deliver-packages",
+      "name": "Deliver Packages",
+      "character": "Pilot Pete",
+      "chapter": 4,
+      "start": "Pete texts Jason shortly after Pool Party.",
+      "overview": "A pilot with packages that need delivering, no questions asked.",
+      "guide": [
+        "No step-by-step guide written yet. Start point: Pete texts Jason shortly after Pool Party.",
+        "Know the steps? Add them to data/side-quests.json."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "playable": "Jason",
+      "countsForStrangersAndFreaks": true
+    },
+    {
+      "id": "sq-shayna-this-is-a-free-call-from",
+      "name": "This Is a Free Call From...",
+      "character": "Shayna",
+      "chapter": 4,
+      "start": "Shayna calls Lucia at random during free roam in Chapter 4.",
+      "overview": "An unexpected phone call from an old friend.",
+      "guide": [
+        "When Shayna's call comes in as Lucia, answer it right away.",
+        "Go pick her up from the prison."
+      ],
+      "map": null,
+      "sources": [
+        "https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/",
+        "https://powerupgaming.co.uk/2026/11/27/gta-6-all-missable-content-in-story-mode/"
+      ],
+      "missable": {
+        "chapter": 4,
+        "before": "Sunset",
+        "note": "Time-sensitive: act as soon as the call appears."
+      },
+      "playable": "Lucia",
+      "countsForStrangersAndFreaks": false
+    }
+  ]
+}

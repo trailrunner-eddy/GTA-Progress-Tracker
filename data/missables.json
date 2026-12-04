@@ -1,0 +1,230 @@
+{
+  "title": "Missables by Chapter",
+  "note": "Community reports, not official. Chapters 1 to 5 are covered; later chapters are not yet documented. When in doubt, finish optional content before the listed mission.",
+  "sources": [
+    "https://powerupgaming.co.uk/2026/11/27/gta-6-all-missable-content-in-story-mode/",
+    "https://gameriv.com/gta-6-all-points-of-no-return/"
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Chapter 1",
+      "pointOfNoReturn": "Tourist Trap",
+      "items": [
+        {
+          "id": "mis-1-jason-s-house-repairs",
+          "name": "Jason's house repairs",
+          "detail": "Do all four optional repairs before Lucia comes home."
+        },
+        {
+          "id": "mis-1-lucia-s-homecoming-errands",
+          "name": "Lucia's homecoming errands",
+          "detail": "Finish all five optional errands before picking Lucia up; skipping them weakens your starting relationship."
+        },
+        {
+          "id": "mis-1-balcony-meditation",
+          "name": "Balcony meditation",
+          "detail": "After Down to Earth, talk to Lucia and follow her to the balcony before leaving the house."
+        },
+        {
+          "id": "mis-1-clock-out",
+          "name": "Clock Out",
+          "detail": "Answer Lucia's call after Day Release and pick her up from Key Lento Community Center before 4 PM in-game the next day."
+        },
+        {
+          "id": "mis-1-donnie-s-h-l-38",
+          "name": "Donnie's H&L .38",
+          "detail": "During Don Gone, take the revolver from Donnie's car trunk before the car is destroyed."
+        },
+        {
+          "id": "mis-1-donnie-s-aviators",
+          "name": "Donnie's aviators",
+          "detail": "During Don Gone, grab the sunglasses from Donnie's trailer."
+        },
+        {
+          "id": "mis-1-trailer-cash",
+          "name": "Trailer cash",
+          "detail": "During Gone Fishing, search the trailer at camp before you board the seaplane."
+        },
+        {
+          "id": "mis-1-lucia-s-sunglasses",
+          "name": "Lucia's sunglasses",
+          "detail": "During Day Release, talk to the couple near the stairs on the yacht's middle deck."
+        },
+        {
+          "id": "mis-1-get-shirley-s-rum-steal-the-scooter",
+          "name": "Get Shirley's Rum + Steal the Scooter",
+          "detail": "Both of Shirley's errands are Chapter 1 only."
+        },
+        {
+          "id": "mis-1-five-house-magazines",
+          "name": "Five house magazines",
+          "detail": "Pick up the five publications in Jason's house before you lose the house."
+        },
+        {
+          "id": "mis-1-jason-s-floorboard-cash-stash",
+          "name": "Jason's floorboard cash stash",
+          "detail": "Use the stash next to Jason's bed before starting Tourist Trap."
+        },
+        {
+          "id": "mis-1-buckme-family-savings",
+          "name": "BuckMe Family Savings",
+          "detail": "Move Pocket Cash and Checking into Family Savings before Tourist Trap; money left elsewhere is lost."
+        },
+        {
+          "id": "mis-1-ring-the-bell",
+          "name": "Ring the Bell!",
+          "detail": "After Day Release, meet Cal at the Rusty Anchor, choose Give Ride Home and drive him home, before meeting Brian in Swamped."
+        },
+        {
+          "id": "mis-1-find-the-lost-drugs",
+          "name": "Find the Lost Drugs",
+          "detail": "After Down to Earth, search the four zones and deliver the drugs to a fence."
+        },
+        {
+          "id": "mis-1-ultimate-edition-vehicles",
+          "name": "Ultimate Edition vehicles",
+          "detail": "Collect the Dinka Enduro and Crest Kayak at Jason's house, and the Ganado Retro Build from Coastal Auto Care after Just a Scratch."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": "Chapter 2",
+      "pointOfNoReturn": "Checking Out",
+      "items": [
+        {
+          "id": "mis-2-starlet-motel-cards",
+          "name": "Starlet Motel cards",
+          "detail": "Victor Maravilla (kitchen fridge), Vicki (office bathroom, by the toilet), Bryson Powers (laundry room washing machine)."
+        },
+        {
+          "id": "mis-2-starlet-motel-magazines",
+          "name": "Starlet Motel magazines",
+          "detail": "Help Me Help You Help Me (reception) and Wizard Wang (cafeteria counter)."
+        },
+        {
+          "id": "mis-2-lucia-s-necklace",
+          "name": "Lucia's necklace",
+          "detail": "Only if it was handed over as collateral: pay the outstanding motel bill as Lucia during Behind on Payments."
+        },
+        {
+          "id": "mis-2-register-vehicles-with-moses",
+          "name": "Register vehicles with Moses",
+          "detail": "Register any car you want to keep."
+        },
+        {
+          "id": "mis-2-creepy-photos-missing-tourists-questline",
+          "name": "Creepy photos / Missing Tourists questline",
+          "detail": "Reportedly lost after you move to Vice City (unconfirmed). Do it now to be safe."
+        },
+        {
+          "id": "mis-2-collect-everything-before-the-bathroom-door",
+          "name": "Collect everything before the bathroom door",
+          "detail": "Grab the motel items before you interact with the motel room's bathroom door."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": "Chapter 3",
+      "pointOfNoReturn": "The Cartel Heist",
+      "items": [
+        {
+          "id": "mis-3-race-against-yago",
+          "name": "Race Against Yago",
+          "detail": "A limited-time invite after Join a Street Race and Bumper to Bumper. Accept before the hourglass runs out."
+        },
+        {
+          "id": "mis-3-dubious-provenance-follow-ups",
+          "name": "Dubious Provenance follow-ups",
+          "detail": "Find the bag in the Bayside apartment closet, meet Halifax, and finish his jobs."
+        },
+        {
+          "id": "mis-3-boobie-s-bricks",
+          "name": "Boobie's bricks",
+          "detail": "During Bricked Up, take the red bag from the table in the first room ($3,500)."
+        },
+        {
+          "id": "mis-3-vanessa-s-growler",
+          "name": "Vanessa's Growler",
+          "detail": "Unlock her laptop (Muffins, Queen, 15), then enter 92665 at the garage on Del Rio Boulevard, La Perle."
+        },
+        {
+          "id": "mis-3-monty-s-1992-pistol",
+          "name": "Monty's 1992 Pistol",
+          "detail": "During The Missing Link, take it from the photography room before you leave it."
+        },
+        {
+          "id": "mis-3-gil-s-kalinga-50",
+          "name": "Gil's Kalinga .50",
+          "detail": "During Safe Word, complete the optional safe-cracking practice and take the rewards (pistol plus $1,500)."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": "Chapter 4",
+      "pointOfNoReturn": "Sunset (Y Hotel front desk)",
+      "items": [
+        {
+          "id": "mis-4-this-is-a-free-call-from",
+          "name": "This Is a Free Call From...",
+          "detail": "Answer Shayna's call as Lucia and pick her up from prison as soon as it appears."
+        },
+        {
+          "id": "mis-4-bad-driver",
+          "name": "Bad Driver!",
+          "detail": "After Party Hard, go to the bar when Andrea contacts you and deal with Felipe, before Power Play."
+        },
+        {
+          "id": "mis-4-francisco-s-lmg-6",
+          "name": "Francisco's LMG-6",
+          "detail": "During VCIA Takedown's final shootout, take Francisco's weapon before getting in the van."
+        },
+        {
+          "id": "mis-4-pete-s-kz-59",
+          "name": "Pete's KZ-59",
+          "detail": "During The Last Mile: Passing the Torch, take it from the table in the hangar's back room."
+        },
+        {
+          "id": "mis-4-shitzu-squalo-ultimate-edition",
+          "name": "Shitzu Squalo (Ultimate Edition)",
+          "detail": "Collect the boat from the Washington Beach dock."
+        },
+        {
+          "id": "mis-4-attend-eddie-acosta-s-party",
+          "name": "Attend Eddie Acosta's Party",
+          "detail": "Reported missable; accept when Eddie calls."
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "title": "Chapter 5",
+      "pointOfNoReturn": "Protective Custody (Abe's office)",
+      "items": [
+        {
+          "id": "mis-5-pay-abe-s-fee",
+          "name": "Pay Abe's fee",
+          "detail": "Pay the $150,000 fee through BuckMe."
+        },
+        {
+          "id": "mis-5-family-savings",
+          "name": "Family Savings",
+          "detail": "Move remaining money into Family Savings if you want it to count toward your ending."
+        },
+        {
+          "id": "mis-5-relationship-and-criminal-profiles",
+          "name": "Relationship and Criminal Profiles",
+          "detail": "Check Jason and Lucia's relationship status and Criminal Profiles."
+        },
+        {
+          "id": "mis-5-manual-save",
+          "name": "Manual save",
+          "detail": "Make a separate manual save before selecting Proceed. After the credits you return to just before Protective Custody."
+        }
+      ]
+    }
+  ]
+}

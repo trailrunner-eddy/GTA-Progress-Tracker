@@ -1,0 +1,1943 @@
+{
+  "category": "stunt-jumps",
+  "title": "Stunt Jumps",
+  "icon": "🏍️",
+  "description": "130 vehicle stunt jumps across Leonida. They share a 397-stunt pool with Under the Bridge, Knife Flights and BASE jumps; any 300 count for 100%. 129 of the 130 are named here; add the missing one if you find it.",
+  "items": [
+    {
+      "id": "sj-mile-zero-air-station-south",
+      "name": "Mile Zero Air Station South",
+      "region": "Mariana County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-mile-zero-air-station-southeast",
+      "name": "Mile Zero Air Station Southeast",
+      "region": "Mariana County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-saltrock-bridge-east",
+      "name": "Saltrock Bridge East",
+      "region": "Mariana County",
+      "overview": "Trail jump: follow the trail until you spot the raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-schlott-construction-key-lento",
+      "name": "Schlott Construction Key Lento",
+      "region": "Mariana County",
+      "overview": "Construction-site jump: look for a ramp or raised dirt mound on the site.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-southpoint-airfield",
+      "name": "Southpoint Airfield",
+      "region": "Mariana County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-longneck-trail",
+      "name": "Longneck Trail",
+      "region": "Mariana County",
+      "overview": "Trail jump: follow the trail until you spot the raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-us-route-82-construction",
+      "name": "US Route 82 Construction",
+      "region": "Mariana County",
+      "overview": "Construction-site jump: look for a ramp or raised dirt mound on the site.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-goliath-global-quarry-railroad",
+      "name": "Goliath Global Quarry Railroad",
+      "region": "Mariana County",
+      "overview": "Industrial-yard jump: look for a gravel or dirt mound used as a ramp.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-goliath-global-quarry-storage",
+      "name": "Goliath Global Quarry Storage",
+      "region": "Mariana County",
+      "overview": "Industrial-yard jump: look for a gravel or dirt mound used as a ramp.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-goliath-global-quarry-heap",
+      "name": "Goliath Global Quarry Heap",
+      "region": "Mariana County",
+      "overview": "Industrial-yard jump: look for a gravel or dirt mound used as a ramp.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-goliath-global-quarry-lakeside",
+      "name": "Goliath Global Quarry Lakeside",
+      "region": "Mariana County",
+      "overview": "Industrial-yard jump: look for a gravel or dirt mound used as a ramp.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-goliath-global-quarry-conveyor",
+      "name": "Goliath Global Quarry Conveyor",
+      "region": "Mariana County",
+      "overview": "Industrial-yard jump: look for a gravel or dirt mound used as a ramp.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-nehrling-river",
+      "name": "Nehrling River",
+      "region": "Mariana County",
+      "overview": "Trail jump: follow the trail until you spot the raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-key-lento-bridge-east",
+      "name": "Key Lento Bridge East",
+      "region": "Mariana County",
+      "overview": "Trail jump: follow the trail until you spot the raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-saltrock-bridge-west",
+      "name": "Saltrock Bridge West",
+      "region": "Mariana County",
+      "overview": "Uses the broken western span of the old bridge that runs next to the newer road bridge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-key-lento-bridge-west",
+      "name": "Key Lento Bridge West",
+      "region": "Mariana County",
+      "overview": "Launches off the old western deck sitting beside the taller modern Key Lento crossing.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-peregrine-bay-coastal",
+      "name": "Peregrine Bay Coastal",
+      "region": "Vice-Dale County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-hamlet-backyard",
+      "name": "Hamlet Backyard",
+      "region": "Vice-Dale County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-anderson-murphy-construction",
+      "name": "Anderson Murphy Construction",
+      "region": "Vice-Dale County",
+      "overview": "Construction-site jump: look for a ramp or raised dirt mound on the site.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-apollo-aggregates-quarry",
+      "name": "Apollo Aggregates Quarry",
+      "region": "Vice-Dale County",
+      "overview": "Industrial-yard jump: look for a gravel or dirt mound used as a ramp.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-gator-plaza-parking",
+      "name": "Gator Plaza Parking",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-peacock-estate",
+      "name": "Peacock Estate",
+      "region": "Vice-Dale County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-skorpen-brothers-recycling",
+      "name": "Skorpen Brothers Recycling",
+      "region": "Vice-Dale County",
+      "overview": "Industrial-yard jump: look for a gravel or dirt mound used as a ramp.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-cargo-road-construction",
+      "name": "Cargo Road Construction",
+      "region": "Vice-Dale County",
+      "overview": "Construction-site jump: look for a ramp or raised dirt mound on the site.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-west-vice-dale-county-broken-bridge",
+      "name": "West Vice-Dale County Broken Bridge",
+      "region": "Vice-Dale County",
+      "overview": "Broken-bridge jump: scope out the missing section and its approach before you go full speed.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-schlott-construction-west-vice-dale-county",
+      "name": "Schlott Construction West Vice-Dale County",
+      "region": "Vice-Dale County",
+      "overview": "Construction-site jump: look for a ramp or raised dirt mound on the site.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-interstate-404",
+      "name": "Interstate 404",
+      "region": "Vice-Dale County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-west-vice-dale-county-landfill",
+      "name": "West Vice-Dale County Landfill",
+      "region": "Vice-Dale County",
+      "overview": "Industrial-yard jump: look for a gravel or dirt mound used as a ramp.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-vcia-north-central-gate",
+      "name": "VCIA North Central Gate",
+      "region": "Vice-Dale County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-vcia-gator-parking",
+      "name": "VCIA Gator Parking",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-tequesta-mvp-park",
+      "name": "Tequesta MVP Park",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-tequesta-park-in",
+      "name": "Tequesta Park In",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-sw-4th-avenue-construction",
+      "name": "SW 4th Avenue Construction",
+      "region": "Vice-Dale County",
+      "overview": "Construction-site jump: look for a ramp or raised dirt mound on the site.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-vice-city-parking-department-downtown",
+      "name": "Vice City Parking Department Downtown",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-valdemar-on-the-river-parking-north",
+      "name": "Valdemar on the River Parking North",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-valdemar-on-the-river-parking-south",
+      "name": "Valdemar on the River Parking South",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-downtown-mvp-park",
+      "name": "Downtown MVP Park",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-shoreline-park-amphitheater",
+      "name": "Shoreline Park Amphitheater",
+      "region": "Vice-Dale County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-mariner-s-highway",
+      "name": "Mariner's Highway",
+      "region": "Vice-Dale County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-port-vice-city-plus-parking",
+      "name": "Port Vice City Plus Parking",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-dalton-island-sculpture-park",
+      "name": "Dalton Island Sculpture Park",
+      "region": "Vice-Dale County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-harrison-harbor-parking",
+      "name": "Harrison Harbor Parking",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-vice-beach-police-headquarters",
+      "name": "Vice Beach Police Headquarters",
+      "region": "Vice-Dale County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-cruda-y-asi",
+      "name": "Cruda Y Asi",
+      "region": "Vice-Dale County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-sixth-harper-parking",
+      "name": "Sixth & Harper Parking",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-ocean-beach-plus-parking",
+      "name": "Ocean Beach Plus Parking",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-ocean-beach-mvp-park-south",
+      "name": "Ocean Beach MVP Park South",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-ocean-beach-mvp-park-north",
+      "name": "Ocean Beach MVP Park North",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-vice-city-parking-department-ocean-beach",
+      "name": "Vice City Parking Department Ocean Beach",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-vice-beach-park-in",
+      "name": "Vice Beach Park In",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-7777-ocean-beach-parking",
+      "name": "7777 Ocean Beach Parking",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-nolan-center-parking",
+      "name": "Nolan Center Parking",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-hoopla-construction",
+      "name": "Hoopla Construction",
+      "region": "Vice-Dale County",
+      "overview": "Construction-site jump: look for a ramp or raised dirt mound on the site.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-dolly-and-darrel-zimmermann-parking",
+      "name": "Dolly and Darrel Zimmermann Parking",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-mastodon-u-s-a",
+      "name": "Mastodon U.S.A",
+      "region": "Vice-Dale County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-blackwell-sandrock",
+      "name": "Blackwell Sandrock",
+      "region": "Vice-Dale County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-la-perle-parking-lot",
+      "name": "La Perle Parking Lot",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-leone-street",
+      "name": "Leone Street",
+      "region": "Vice-Dale County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-go-postal",
+      "name": "Go Postal",
+      "region": "Vice-Dale County",
+      "overview": "Look for a red-and-white checkered ramp in the airport's freight area.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-vcia-concourse",
+      "name": "VCIA Concourse",
+      "region": "Vice-Dale County",
+      "overview": "A dirt rise next to the road, surrounded by construction cones.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-banner-hotel-spa-parking",
+      "name": "Banner Hotel & Spa Parking",
+      "region": "Vice-Dale County",
+      "overview": "A short wooden plank ramp at the edge of the parking roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-dth-depot-parking",
+      "name": "DTH Depot Parking",
+      "region": "Vice-Dale County",
+      "overview": "Rooftop parking; the launch edge points at the warehouse roof next door.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-ocean-beach-marina",
+      "name": "Ocean Beach Marina",
+      "region": "Vice-Dale County",
+      "overview": "A marked ramp next to the marina water, close to the park.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-opulence-construction",
+      "name": "Opulence Construction",
+      "region": "Vice-Dale County",
+      "overview": "Follow the construction strip beside the waterfront building to a dirt ramp.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-interstate-97-east",
+      "name": "Interstate 97 East",
+      "region": "Vice-Dale County",
+      "overview": "Roadworks on the east side of the interchange, marked by cones and orange machinery.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-apollo-aggregates-south",
+      "name": "Apollo Aggregates South",
+      "region": "Vice-Dale County",
+      "overview": "A dark gravel mound between red barriers.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-vcia-storage-facility",
+      "name": "VCIA Storage Facility",
+      "region": "Vice-Dale County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-vice-city-parking-department-salton",
+      "name": "Vice City Parking Department Salton",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-vice-city-parking-department-tequesta",
+      "name": "Vice City Parking Department Tequesta",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-interstate-97-west",
+      "name": "Interstate 97 West",
+      "region": "Vice-Dale County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-vice-dale-police-parking",
+      "name": "Vice-Dale Police Parking",
+      "region": "Vice-Dale County",
+      "overview": "Parking-structure jump: look for the launch edge on the lot or garage roof.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-lake-leonida-lock-south",
+      "name": "Lake Leonida Lock South",
+      "region": "Leonard County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-lake-leonida-lock-east",
+      "name": "Lake Leonida Lock East",
+      "region": "Leonard County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-waste-transfer-services-lake",
+      "name": "Waste Transfer Services Lake",
+      "region": "Leonard County",
+      "overview": "Industrial-yard jump: look for a gravel or dirt mound used as a ramp.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-waste-transfer-services-pond",
+      "name": "Waste Transfer Services Pond",
+      "region": "Leonard County",
+      "overview": "Industrial-yard jump: look for a gravel or dirt mound used as a ramp.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-waste-transfer-services-north",
+      "name": "Waste Transfer Services North",
+      "region": "Leonard County",
+      "overview": "Industrial-yard jump: look for a gravel or dirt mound used as a ramp.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-waste-transfer-services-south",
+      "name": "Waste Transfer Services South",
+      "region": "Leonard County",
+      "overview": "Industrial-yard jump: look for a gravel or dirt mound used as a ramp.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-lake-bonner-construction-east",
+      "name": "Lake Bonner Construction East",
+      "region": "Leonard County",
+      "overview": "Construction-site jump: look for a ramp or raised dirt mound on the site.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-lake-bonner-construction-west",
+      "name": "Lake Bonner Construction West",
+      "region": "Leonard County",
+      "overview": "Construction-site jump: look for a ramp or raised dirt mound on the site.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-thundergulf",
+      "name": "Thundergulf",
+      "region": "Leonard County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-richard-barebone-overpass-south",
+      "name": "Richard Barebone Overpass South",
+      "region": "Leonard County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-richard-barebone-overpass-north",
+      "name": "Richard Barebone Overpass North",
+      "region": "Leonard County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-kalaga-river",
+      "name": "Kalaga River",
+      "region": "Leonard County",
+      "overview": "Trail jump: follow the trail until you spot the raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-the-free-state-of-henry-perculay",
+      "name": "The Free State of Henry Perculay",
+      "region": "Leonard County",
+      "overview": "A dirt ledge above the farm, reached by a hill path lined with trees.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-the-hog-house",
+      "name": "The Hog House",
+      "region": "Kelly County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-gellhorn-pylons",
+      "name": "Gellhorn Pylons",
+      "region": "Kelly County",
+      "overview": "A dirt rise next to electricity pylons on the hill. Optional challenge: land it in a Pickup-class vehicle.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-gellhorn-international-raceway",
+      "name": "Gellhorn International Raceway",
+      "region": "Kelly County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-gellhorn-hilltop",
+      "name": "Gellhorn Hilltop",
+      "region": "Kelly County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-gellhorn-campsite",
+      "name": "Gellhorn Campsite",
+      "region": "Kelly County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-abandoned-radio-station",
+      "name": "Abandoned Radio Station",
+      "region": "Kelly County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-draper-island",
+      "name": "Draper Island",
+      "region": "Kelly County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-gellhorn-drive-in-theatre",
+      "name": "Gellhorn Drive-In Theatre",
+      "region": "Kelly County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-prairie-court",
+      "name": "Prairie Court",
+      "region": "Kelly County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-port-gellhorn-center-of-praise-purpose",
+      "name": "Port Gellhorn Center of Praise & Purpose",
+      "region": "Kelly County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-county-route-62-roadworks",
+      "name": "County Route 62 Roadworks",
+      "region": "Kelly County",
+      "overview": "Construction-site jump: look for a ramp or raised dirt mound on the site.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-kelly-river",
+      "name": "Kelly River",
+      "region": "Kelly County",
+      "overview": "Trail jump: follow the trail until you spot the raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-south-ambrosia-broken-bridge",
+      "name": "South Ambrosia Broken Bridge",
+      "region": "Kelly County",
+      "overview": "Broken-bridge jump: scope out the missing section and its approach before you go full speed.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-south-ambrosia-water-treatment",
+      "name": "South Ambrosia Water Treatment",
+      "region": "Kelly County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-saputka-river",
+      "name": "Saputka River",
+      "region": "Kelly County",
+      "overview": "Trail jump: follow the trail until you spot the raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-manifest-canyon-trail-east",
+      "name": "Manifest Canyon Trail East",
+      "region": "Kelly County",
+      "overview": "Trail jump: follow the trail until you spot the raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-manifest-canyon-trail-west",
+      "name": "Manifest Canyon Trail West",
+      "region": "Kelly County",
+      "overview": "Trail jump: follow the trail until you spot the raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-mud-club-pond",
+      "name": "Mud Club Pond",
+      "region": "Kelly County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-manifest-canyon",
+      "name": "Manifest Canyon",
+      "region": "Kelly County",
+      "overview": "Trail jump: follow the trail until you spot the raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-lake-leonida-lock-northwest",
+      "name": "Lake Leonida Lock Northwest",
+      "region": "Kelly County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-lake-leonida-lock-west",
+      "name": "Lake Leonida Lock West",
+      "region": "Kelly County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-lake-leonida-lock-southwest",
+      "name": "Lake Leonida Lock Southwest",
+      "region": "Kelly County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-starlet-motel-construction",
+      "name": "Starlet Motel Construction",
+      "region": "Kelly County",
+      "overview": "Construction-site jump: look for a ramp or raised dirt mound on the site.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-howe-dairy",
+      "name": "Howe Dairy",
+      "region": "Kelly County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-north-kelly-county-railroad",
+      "name": "North Kelly County Railroad",
+      "region": "Kelly County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-north-kelly-county-ledge",
+      "name": "North Kelly County Ledge",
+      "region": "Kelly County",
+      "overview": "Trail jump: follow the trail until you spot the raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-axiom-house",
+      "name": "Axiom House",
+      "region": "Kelly County",
+      "overview": "A ramp beside the railway and cargo yard. Optional challenge: land it in a Mer-Can Blast.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-gellhorn-roadworks-west",
+      "name": "Gellhorn Roadworks West",
+      "region": "Kelly County",
+      "overview": "A dirt mound among unfinished access roads.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-gellhorn-roadworks-east",
+      "name": "Gellhorn Roadworks East",
+      "region": "Kelly County",
+      "overview": "Construction-site jump: look for a ramp or raised dirt mound on the site.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-west-kalaga-logging",
+      "name": "West Kalaga Logging",
+      "region": "Lummox County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-kalaga-ridge",
+      "name": "Kalaga Ridge",
+      "region": "Lummox County",
+      "overview": "Trail jump: follow the trail until you spot the raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-moreau-coal-mound",
+      "name": "Moreau Coal Mound",
+      "region": "Lummox County",
+      "overview": "Industrial-yard jump: look for a gravel or dirt mound used as a ramp.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-us-route-628",
+      "name": "US Route 628",
+      "region": "Lummox County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-moreau-broken-bridge",
+      "name": "Moreau Broken Bridge",
+      "region": "Lummox County",
+      "overview": "Broken-bridge jump: scope out the missing section and its approach before you go full speed.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-north-moreau-broken-bridge",
+      "name": "North Moreau Broken Bridge",
+      "region": "Lummox County",
+      "overview": "Broken-bridge jump: scope out the missing section and its approach before you go full speed.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-bonanza-harbor",
+      "name": "Bonanza Harbor",
+      "region": "Lummox County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-kalaga-pond",
+      "name": "Kalaga Pond",
+      "region": "Lummox County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-dock-coal-company-freeway",
+      "name": "Dock Coal Company Freeway",
+      "region": "Lummox County",
+      "overview": "Industrial-yard jump: look for a gravel or dirt mound used as a ramp.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-macalister-gold-mine",
+      "name": "Macalister Gold Mine",
+      "region": "Lummox County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-mount-kalaga-visitor-center",
+      "name": "Mount Kalaga Visitor Center",
+      "region": "Lummox County",
+      "overview": "A hillside launch next to the approach road.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-kalaga-ramp",
+      "name": "Kalaga Ramp",
+      "region": "Lummox County",
+      "overview": "A dirt trail through the trees leads up to a raised ramp.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-grayson-rail-tunnel",
+      "name": "Grayson Rail Tunnel",
+      "region": "Lummox County",
+      "overview": "A roadside embankment near the rail tunnel.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-mount-kalaga-lookout-point",
+      "name": "Mount Kalaga Lookout Point",
+      "region": "Lummox County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-kalaga-roadside",
+      "name": "Kalaga Roadside",
+      "region": "Lummox County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    },
+    {
+      "id": "sj-millport-harbor",
+      "name": "Millport Harbor",
+      "region": "Lummox County",
+      "overview": "Search around the named landmark for a ramp or raised launch edge.",
+      "guide": [
+        "Open the in-game map: Exploration → Stunt Spots → Stunt Jumps to see if this one is discovered.",
+        "Scout the landing first, then line up straight on the approach and build speed.",
+        "Keep the wheels straight at the lip; a light, agile motorcycle is the safest pick for short run-ups."
+      ],
+      "map": null,
+      "sources": [
+        "https://gtadb.net/articles/gta-6-stunt-jumps-stunts-locations-guide/"
+      ]
+    }
+  ]
+}

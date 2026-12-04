@@ -1,0 +1,17 @@
+{
+  "siteTitle": "GTA VI Completion Hub",
+  "map": {
+    "_comment": "Drop your own map image in assets/ (e.g. assets/map.jpg) and set image + width/height to its pixel size. Pin x/y values in the data files are pixel coordinates on this image (0,0 = top-left).",
+    "image": "assets/map.jpg",
+    "fallbackImage": "assets/map-placeholder.svg",
+    "width": 4096,
+    "height": 4096
+  },
+  "dataFiles": [
+    "data/side-quests.json",
+    "data/stunt-jumps.json",
+    "data/collectible-cards.json",
+    "data/activities.json"
+  ],
+  "missablesFile": "data/missables.json"
+}
